@@ -1,0 +1,131 @@
+# Changelog / Seznam změn
+
+## 0.49 (2026-11-30)
+
+- Admin hned vidí, že na serveru čeká nová verze a že ji /restart nainstaluje (i když se hráč s jinou verzí nemohl připojit). Podrobnější záznam bitvy pro hlášení chyb.
+- *EN:* Admins see at once that a new version waits on the server and that /restart installs it (also when a player with another version could not connect). A more detailed battle log for bug reports.
+
+## 0.48 (2026-11-30)
+
+- Přesnější slučování změn hráčů ve městech a vesnicích se změnami serveru: méně odmítnutých změn, když se tam mezitím něco stalo.
+- *EN:* More precise merging of players' changes in towns and villages with the server's own: fewer refused changes when something happened there meanwhile.
+
+## 0.47 (2026-11-30)
+
+- Změny, které hráč udělá ve městě nebo vesnici (jejich údaje, plenění, popis), se už neztratí, když tam mezitím přijede nebo odjede lord: server je zapracuje. Nová verze protokolu: hráči i hostitelé si musí aktualizovat.
+- *EN:* Changes a player makes in a town or village (its data, a raid, its description) are no longer lost when a lord rides in or out meanwhile: the server merges them. A new protocol version: players and hosts must update.
+
+## 0.46 (2026-11-30)
+
+- Družiny lordů na mapě jsou připojené (k bitvě, k městu) stejně jako na serveru, už ne desítky vteřin jinak. Úkol Vypořádej se s lupiči počítá tlupy, které porazil právě hráč, a pokrok neztratí po bitvě ani po novém připojení. Rozhovory, které mění politiku království, hned přepočítají plány AI na serveru.
+- *EN:* Lords' parties on the map are attached (to a battle, to a town) as on the server, no longer differently for tens of seconds. The Deal with looters quest counts the bands this player beat and keeps its progress over battles and reconnects. Dialogs that change a kingdom's politics recalculate the AI's plans on the server at once.
+
+## 0.45 (2026-11-30)
+
+- Server ke stažení pro každého: vlastní svět si teď může spustit kdokoli (Stáhnout server na webu). Launcher se serverem má panel hostitele: porty světa a bitev, nastavení obtížnosti, spuštění a zastavení serveru, složku serveru a konzoli v novém okně. Obtížnost a AI (poškození, bojová AI, kampaňová AI, rychlost boje) určuje server, výchozí kampaňová AI je Dobrá: říše se nedobývají tak rychle. Esc -> Ukončit po hraní ve světě hru opravdu ukončí.
+- *EN:* The server is now downloadable for everyone: anyone can run their own world (Download server on the web). The launcher with the server has a host panel: world and battle ports, difficulty settings, start and stop, the server's folder and a console in its own window. Difficulty and AI (damage, combat AI, campaign AI, combat speed) are set by the server; the campaign AI defaults to Good, so kingdoms fall less quickly. Esc -> Quit after playing in the world really ends the game.
+
+## 0.44 (2026-11-30)
+
+- Nepřátelští lordi už nenajíždějí jeden za druhým do dlouhé bitvy hráče (jako banditi; kdo se přidá na začátku, bojuje dál), NPC ve scénách sedí jen výjimečně (1 až 2), z poznámek zmizela postava „Hráč“, podrobnější záznam cesty družiny pro hlášení chyb a nová stránka Stav vývoje.
+- *EN:* Enemy lords no longer pile one after another into a player's long battle (as bandits; those joining at the start still fight), NPCs in scenes sit only now and then (1 or 2), the "Player" character is gone from the notes, a more detailed party route log for bug reports and a new development status page.
+
+## 0.43 (2026-11-30)
+
+- Verze 0.43: servery pro 16 a 32 hráčů (velikost se volí v instalátoru serveru, server si sám založí svět, launcher se připojí ke správné variantě; bitvy a aréna i pro hráče 9 až 32); každé království hráče má vlastní barvu, král ji může změnit v Táboře; rozkazy lordům (Veď mě, rozkazy maršála a krále) i úkolové družiny platí v celém světě; vybojované doupě únosců už nezůstane na mapě a při návratu nedá chyby ani druhou kořist; úkol Podej hlášení vojevůdci jmenuje správné město; postavy nesedí na lavici obličejem ke zdi; v okně kořisti se zbytek po Sebrat vše posune nahoru. Aktualizujte hru i server.
+- *EN:* Version 0.43: servers for 16 and 32 players (the size is chosen in the server installer, the server makes its own world, the launcher joins the right variant; battles and the arena for players 9 to 32 too); every player's kingdom has its own colour, which its king can change in the camp menu; orders to lords (Lead the way, the marshal's and king's orders) and quest parties hold in the whole world; a beaten kidnappers' hideout no longer stays on the map and gives no errors or second loot on a return; the report-to-army quest names the right town; characters no longer sit on a bench facing the wall; after Take all the rest of the loot moves up. Update both the game and the server.
+
+## 0.42 (2026-11-29)
+
+- Verze 0.42: v okně kořisti je „Sebrat vše“ (přesune kořist do inventáře, co se vejde); banditi nechají hráče v bitvě a chvíli po ní na pokoji, aby mohl odjet; klik na město, hrad, vesnici nebo jiné místo projde, i když tam stojí jiný hráč; zmizelo cizí jméno „sad“ (okno kořisti, nabídka léna) a „Hráčská frakce“ v Poznámkách; opravený pád hry u popisku družiny na mapě. Aktualizujte hru i server.
+- *EN:* Version 0.42: "Take all" in the loot window (moves the loot into your inventory, as much as fits); bandits leave a player in a battle and shortly after it alone, so that he can ride away; a click on a town, castle, village or other place goes through even when another player stands there; the stray name "sad" (loot window, fief offer) and "Player Faction" in the Notes are gone; fixed a game crash at a party's label on the map. Update both the game and the server.
+
+## 0.41 (2026-11-28)
+
+- Verze 0.41: opravený pád obou her v rozhovoru ve scéně (když se postava druhého hráče zrovna znovu vytvářela); setkání se nezasekne ani po neúspěšném obchodu; okno obchodu při změnách neskáče nahoru a předměty mají ikony; k obléhání vedenému hráčem se ostatní přidají i ve chvíli, kdy staví žebříky nebo čeká. Aktualizujte hru i server.
+- *EN:* Version 0.41: fixed a crash of both games in a talk inside a scene (while the other player's character was being made again); a meeting no longer gets stuck after a failed trade; the trade window no longer jumps to the top on changes and items show their icons; others can join a player's siege also while he builds ladders or waits. Update both the game and the server.
+
+## 0.40 (2026-11-28)
+
+- Verze 0.40: když jeden hráč ze setkání odejde (nebo jde obchodovat), setkání skončí oběma hned, druhý už nevisí v menu a můžete se hned znovu potkat. Konec setkání stáhne i nezodpovězené nabídky smluv a žádosti o ruku. Aktualizujte hru i server.
+- *EN:* Version 0.40: when one player leaves a meeting (or goes to trade), the meeting ends for both at once; the other no longer hangs in the menu and you can meet again right away. The end of a meeting also withdraws unanswered treaty offers and marriage proposals. Update both the game and the server.
+
+## 0.39 (2026-11-28)
+
+- Verze 0.39: v souboji (vyzvaném na mapě i v hospodě) i v tréninku v aréně má každý hráč vlastní tým a hráči proti sobě opravdu bojují. Když jdou dva hráči ve městě do arény, obvyklá odpověď mistrovi arény je pustí do společného boje, kde se vidí. Aktualizujte hru i server.
+- *EN:* Version 0.39: in a duel (challenged on the map or in a tavern) and in arena practice each player has a team of his own and the players really fight each other. When two players in a town go to the arena, the arena master's usual line puts them into one fight where they see each other. Update both the game and the server.
+
+## 0.38 (2026-11-28)
+
+- Verze 0.38: když admin někomu dá předmět nebo peníze (/give, /money), dozví se to jen ten hráč, ostatním se to už neoznamuje. Vyhození, zákaz a předání admina se dál oznamují všem. Stačí aktualizovat server.
+- *EN:* Version 0.38: when an admin gives someone an item or money (/give, /money), only that player hears of it; it is no longer announced to everybody. Kicks, bans and admin changes are still announced to all. Updating the server is enough.
+
+## 0.37 (2026-11-28)
+
+- Verze 0.37: přerušené plenění vesnice (zprávou, oknem nebo jiným hráčem) se už potichu neukončí. Když jsi u vesnice, hra se zeptá jako ve vanille „pokračovat v plenění?“, takže se vesničané nebrání znovu a vztahy se nezhorší podruhé. Aktualizujte hru i server.
+- *EN:* Version 0.37: an interrupted village raid (by news, a window or another player) no longer ends silently. Near the village the game asks as in vanilla "continue looting?", so the villagers don't resist again and relations don't drop a second time. Update both the game and the server.
+
+## 0.36 (2026-11-27)
+
+- Verze 0.36: k obléhání i k polní bitvě, kterou vedou lordi AI, se přidáš jako ve vanille. Strana se vybere podle vztahů, můžeš se připojit k dalšímu útoku nebo do běžící bitvy a obránce se dostane přes obléhací linie dovnitř. Funguje to i proti jinému hráči a vojáky můžeš poslat do útoku bez sebe. V jedné bitvě může být až 32 oddílů. Stavba v lénu končí ve stejnou hodinu u všech hráčů a vlastní scénky ze studia animací se zase dají přidat do hry. Aktualizujte hru i server (protokol 49).
+- *EN:* Version 0.36: you join a siege or a field battle fought by AI lords as in vanilla. Your side is picked by your relations, you can join the next assault or the running battle, and a defender gets inside through the siege lines. It also works against another player, and you can send your soldiers into the assault without you. One battle can hold up to 32 contingents. Building in a fief ends at the same hour for every player, and your own scenes from the animation studio can be added to the game again. Update both the game and the server (protocol 49).
+
+## 0.35 (2026-11-27)
+
+- Verze 0.35: psaní do chatu na mapě už nezastaví mapu ani necukne kamerou; obléhání a plenění jsou na mapě vidět jako ve vanille; muži sedí rytířsky a scény v menu G se řídí pohlavím postav. Aktualizujte hru i server.
+- *EN:* Version 0.35: typing in the chat on the map no longer stops the map or jerks the camera; sieges and raids show on the map as in vanilla; men sit like knights and the G menu scenes follow the characters' genders. Update both the game and the server.
+
+## 0.34 (2026-11-27)
+
+- Verze 0.34: plenění vesnice dává zkušenosti a kořist; cíle úkolů (lupiči, doupata, hledaní lordi) jsou sdílené a už nemizí; obléhání se staví a čeká jako ve vanille; Backspace ve společné bitvě otevírá rozkazy; dveře v síních vedou tam, kam ukazují; cesta po mapě obchází překážky; nové tlačítko Výuka boje v launcheru; scény v menu G se nezavírají a zatmívají jen při pohybu kamery; zprávy v chatu zůstávají déle. Aktualizujte hru i server.
+- *EN:* Version 0.34: raiding a village gives experience and loot; quest targets (bandits, lairs, wanted lords) are shared and no longer vanish; sieges are built and waited out as in vanilla; Backspace opens the orders in a joint battle; hall doors lead where they say; travel on the map goes around obstacles; a new Combat tutorial button in the launcher; G menu scenes no longer close and fade only when the camera moves; chat messages stay longer. Update both the game and the server.
+
+## 0.33 (2026-11-27)
+
+- Verze 0.33: opravy z dlouhých zátěžových her tří hráčů: jízda za hráčem v noci už neztrácí cíl, nedokončená dohra po vítězné bitvě neblokuje další bitvu, hráč už nečeká v menu setkání, zatímco ho čeká společná bitva, a vstup do žaláře bez scény už neshodí hru. Aktualizujte hru i server.
+- *EN:* Version 0.33: fixes from long three-player stress games: following another player at night no longer loses the target, an unfinished aftermath of a won battle no longer blocks the next battle, a player no longer waits in the encounter menu while his joint battle waits for him, and entering a dungeon without a scene no longer crashes the game. Update both the game and the server.
+
+## 0.32 (2026-11-26)
+
+- Verze 0.32: aktualizace jsou podepsané (launcher i server nepodepsanou odmítnou); služba serveru běží ze složky v Program Files a hry spouští pod účtem hostitele; /login po 5 špatných pokusech na 5 minut zablokuje. Zprávy hráčů a řádky ze světa si každý přečte ve svém jazyce, i na smíšeném česko-anglickém serveru. Aktualizujte hru i server (protokol 48).
+- *EN:* Version 0.32: updates are signed (the launcher and the server refuse an unsigned one); the server service runs from a folder in Program Files and starts the games as the host's user; /login blocks for 5 minutes after 5 wrong tries. Players' news and the world's lines reach everyone in their own language, also on a mixed Czech and English server. Update both the game and the server (protocol 48).
+
+## 0.31 (2026-11-26)
+
+- Verze 0.31: opravy z prověření celého systému: hráč, který opustí společnou bitvu dřív, už nedostane zpátky padlé; obchod po vypršení nepředá zboží dvakrát; jméno jinými velkými písmeny nezaloží nový slot; server odmítne poškozené zprávy a po novém připojení hráče uklidí staré spojení; změna vztahu s lordem se už neztratí; server se sám aktualizuje, jen když nikdo nehraje. Chat na mapě má obrysové písmo místo černého pozadí, Enter a Esc fungují i v bitvě. Aktualizujte hru i server (protokol 47).
+- *EN:* Version 0.31: fixes from a review of the whole system: a player who leaves a joint battle early no longer gets his dead men back; a trade timeout no longer delivers the goods twice; a name in a different case no longer gets a new slot; the server refuses malformed messages and cleans up an old connection when a player reconnects; a changed relation with a lord is no longer lost; the server updates itself only when nobody plays. The chat on the map has outlined text instead of a black panel, and Enter and Esc work in battles too. Update both the game and the server (protocol 47).
+
+## 0.30 (2026-11-26)
+
+- Verze 0.30: chat ve hře vlevo nahoře: Enter ho otevře na mapě, ve scénách i v bitvách, Enter pošle zprávu (i příkazy s /), Esc zavře; ve scénách a bitvách nové zprávy na chvíli vyskočí. Stránka hráče v Poznámkách vypadá jako stránka lorda: postava s jeho vlastním praporcem, proslulost, léna a komu slouží, pod tím údaje hráče. Oprava: stránky lordů v Poznámkách zase mají text. Aktualizujte hru i server.
+- *EN:* Version 0.30: an in-game chat top left: Enter opens it on the map, in scenes and in battles, Enter sends (/commands too), Esc closes; in scenes and battles new lines pop up for a moment. A player's page in the Notes looks like a lord's page: the character with his own banner, renown, fiefs and whom he serves, the player's details below. A fix: lords' pages in the Notes have their text again. Update both the game and the server.
+
+## 0.29 (2026-11-26)
+
+- Verze 0.29: launcher má okno „Co je nového“ se všemi vydáními a čísla verzí (0.29, 1.0 bude 1.0.0). Offline hráč zaparkovaný v lénu, které AI oblehne, s družinou odjede kousek od hradu a zůstane zmrazený; hrad brání jen posádka. Oprava: hra už nezamění hráčovu družinu s dočasnou družinou. Aktualizujte hru i server.
+- *EN:* Version 0.29: the launcher has a "What's new" window with every release and version numbers (0.29; 1.0 will be 1.0.0). An offline player parked in a fief the AI besieges leaves with his party to a spot near the castle and stays frozen; only the garrison defends. A fix: the game no longer mistakes a temporary party for the player's own. Update both the game and the server.
+
+## 0.28 (2026-11-26)
+
+- Verze 0.28: rozhovor dvou hráčů je skutečný rozhovor: na pozdrav i na každou otázku jsou odpovědi, čeká se jen po otázce (místo „Počkat na odpověď“ je „Tak co?“), rozloučení je jasné a bez problikávání menu. Okno obchodu se při změně nabídky druhého hráče už nezavře. Aktualizujte hru i server.
+- *EN:* Version 0.28: a talk between two players is a real conversation: the greeting and every question have answers, you wait only after a question ("So?" instead of "Wait for an answer"), the farewell is clear and the menu no longer flashes. The trade window no longer closes when the other player changes the offer. Update both the game and the server.
+
+## 0.27 (2026-11-26)
+
+- Verze 0.27: offline hráč je zmrazený a chráněný (družina nejí, neplatí žold, nepřijde o morálku ani zajatce, AI na něj neútočí; ostatní ho vidí se značkou zZz) a žaláře jeho lén si drží zajatce. Správce má v seznamu na Tab menu po kliknutí na hráče (teleport, léčení, vyhodit, uvolnit slot a další), příkazy berou číslo slotu (#3) a /characters vypíše i offline postavy. Jména s diakritikou fungují. Restart serveru nainstaluje novou verzi, je-li k dispozici; server při startu kontroluje bránu firewall. Opravy: nezdařené připojení k bitvě hned uvolní vojsko, rozhovor dvou hráčů na mapě se po rozloučení neotevírá znovu, sedící NPC v rozhovoru jen otočí hlavu, stálá místa lordů v síni, menší popisek karavany, srozumitelnější hláška zavřené arény v noci. Aktualizujte hru i server.
+- *EN:* Version 0.27: an offline player is frozen and protected (the party eats nothing, pays no wages, loses no morale or prisoners, the AI doesn't attack it; others see it marked zZz) and the dungeons of his fiefs keep their prisoners. Admins get a menu on clicking a player in the Tab list (teleport, heal, kick, free the slot and more); commands accept a slot number (#3) and /characters lists offline characters too. Names with diacritics work. A server restart installs a newer version when there is one; the server checks the firewall at start. Fixes: a failed battle join releases the troops at once, a talk of two players on the map no longer reopens after the farewell, a seated NPC only turns its head in a talk, lords keep stable places in the hall, a smaller caravan label, a clearer message for the closed arena at night. Update both the game and the server.
+
+## 0.26 (2026-11-25)
+
+- Verze 0.26: hráč-král vylepšuje vesnice a města na svém území. Choť má podíl z příjmů i když hráč nehraje a staví v lénech, posádka drží jen během hry. Server může běžet bez okna (headless = 1). Opravy: plenění vesnice už nezruší starší stav světa. Aktualizujte hru i server.
+- *EN:* Version 0.26: a player king improves villages and towns on his land. The spouse gets a share of the income even while the player is away and builds in the fiefs; the garrison holds only while playing. The server can run without a window (headless = 1). Fixes: raiding a village no longer undoes an older world state. Update both the game and the server.
+
+## 0.25 (2026-11-25)
+
+- Verze 0.25: konzole serveru, okna serveru už nekradou fokus, stav a zálohy světa. Bitvy i aréna jdou přes jeden port: hostitelé přesměrují jen UDP 7777 a 7240. Lua skripty serveru (události, příkazy, časovače, úložiště, knihovna a příklady). Opravy: stav měst se mezi hráči už nerozchází. Aktualizujte hru i server.
+- *EN:* Version 0.25: a server console, the server's windows no longer steal the focus, world status and backups. Battles and the arena share one port: hosts forward only UDP 7777 and 7240. Server Lua scripts (events, commands, timers, storage, a library and examples). Fixes: the towns' state no longer drifts apart between players. Update both the game and the server.
+
+## 0.24 (2026-11-25)
+
+- Verze 0.24: společné obléhání hradů a měst, i hráč proti hráči. Správci serveru mají mise a nové příkazy (a Lua pro družiny, svět, oznámení a úkoly). Scénky na klávese G a pět nových gest. Aktualizujte hru i server.
+- *EN:* Version 0.24: joint sieges of castles and towns, player against player too. Server admins get missions and new commands (and Lua for parties, the world, notices and quests). Scenes on the G key and five new gestures. Update both the game and the server.
