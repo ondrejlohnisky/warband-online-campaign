@@ -1,5 +1,10 @@
 # Changelog / Seznam změn
 
+## 0.51 (2026-12-01)
+
+- Dílny ve městech jsou pronajaté na 120 dní: nájem prodloužíš rozhovorem s mistrem dílny, po vypršení dílna zanikne a město je volné pro ostatní. Nejvýš 5 dílen na hráče.
+- *EN:* Town workshops are leased for 120 days: a talk with the master craftsman renews the lease; when it runs out the workshop closes and the town is free for others. At most 5 workshops a player.
+
 ## 0.50 (2026-12-01)
 
 - Vazal nese titul lorda národa svého království (Hrabě, Bojar, Jarl, Emír, Nojan), každý hráč ho vidí ve svém jazyce. Vydání jsou nově i na GitHubu (odkaz na webu).
