@@ -1,5 +1,10 @@
 # Changelog / Seznam změn
 
+## 0.50 (2026-12-01)
+
+- Vazal nese titul lorda národa svého království (Hrabě, Bojar, Jarl, Emír, Nojan), každý hráč ho vidí ve svém jazyce. Vydání jsou nově i na GitHubu (odkaz na webu).
+- *EN:* A vassal carries the lord's title of his kingdom's people (Count, Boyar, Jarl, Emir, Noyan), each player sees it in their own language. Releases are now on GitHub too (link on the website).
+
 ## 0.49 (2026-11-30)
 
 - Admin hned vidí, že na serveru čeká nová verze a že ji /restart nainstaluje (i když se hráč s jinou verzí nemohl připojit). Podrobnější záznam bitvy pro hlášení chyb.
