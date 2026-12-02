@@ -1,11 +1,12 @@
--- Helpers for server scripts, WBMP server Lua standard library (docs/lua_api.md).
+-- Helpers for server scripts, standard library of the server's Lua (lua_api.en.md).
+-- Pomocné funkce pro skripty serveru, standardní knihovna Lua serveru (lua_api.md).
 --   local util = require("lib.util")
---   util.tell(slot, "Welcome!", "Vítej!")         a line to one player in its own language
---   util.announce("War!", "Válka!")               a line to everybody
+--   util.tell(slot, "Welcome!", "Vítej!")         a line to one player in their language / řádek jednomu hráči
+--   util.announce("War!", "Válka!")               a line to everybody / řádek všem
 local colors = require("lib.colors")
 local util = {}
 
--- text ---------------------------------------------------------------------------------------------------------------
+-- text / text ---------------------------------------------------------------------------------------------------------------
 function util.trim(s) return (s:gsub("^%s+", ""):gsub("%s+$", "")) end
 
 function util.split(s, sep)
@@ -26,7 +27,7 @@ end
 
 function util.starts_with(s, prefix) return s:sub(1, #prefix) == prefix end
 
--- 12345 -> "12 345"
+-- 12345 -> "12 345" (digits in groups / číslice po skupinách)
 function util.number(n)
   local s = tostring(math.floor(n))
   local sign, digits = s:match("^(-?)(%d+)$")
@@ -35,27 +36,29 @@ function util.number(n)
   return sign .. digits
 end
 
--- money in both languages: util.money(1500) -> "1 500 denars" / "1 500 denárů"
+-- money in both languages / peníze v obou jazycích: util.money(1500) -> "1 500 denars" / "1 500 denárů"
 function util.money(n) return wb.text(util.number(n) .. " denars", util.number(n) .. " denárů") end
 
--- the game's date in both languages: "day 12, 14:00" / "den 12, 14:00"
+-- the game's date in both languages / herní datum v obou jazycích: "day 12, 14:00" / "den 12, 14:00"
 function util.game_time(hours)
   hours = hours or wb.time.hours()
   local day, hour = math.floor(hours / 24), math.floor(hours % 24)
   return wb.text(string.format("day %d, %02d:00", day, hour), string.format("den %d, %02d:00", day, hour))
 end
 
--- chat -------------------------------------------------------------------------------------------------------------------
--- one player (slot), in its game's language; cz may be nil (the English line for both)
+-- chat / chat -------------------------------------------------------------------------------------------------------------------
+-- one player (slot), in their game's language; cz may be nil (the English line for both)
+-- jeden hráč (slot), v jazyce jeho hry; cz smí být nil (anglický řádek pro oba jazyky)
 function util.tell(slot, en, cz, color)
   wb.chat.send(slot, cz and wb.text(en, cz) or en, color or colors.info)
 end
 
+-- everybody, with "[Server]" in front / všem, s "[Server]" na začátku
 function util.announce(en, cz, color)
   wb.chat.broadcast("[Server] " .. (cz and wb.text(en, cz) or en), color or colors.server)
 end
 
--- tables -----------------------------------------------------------------------------------------------------------------
+-- tables / tabulky -----------------------------------------------------------------------------------------------------------------
 function util.copy(t)
   if type(t) ~= "table" then return t end
   local out = {}
@@ -83,7 +86,7 @@ function util.count(t)
   return n
 end
 
--- a random element of a list (nil when it is empty)
+-- a random element of a list (nil when it is empty) / náhodný prvek seznamu (nil, když je prázdný)
 function util.pick(list)
   if #list == 0 then return nil end
   return list[math.random(#list)]
@@ -91,8 +94,8 @@ end
 
 function util.clamp(v, low, high) return math.max(low, math.min(high, v)) end
 
--- the world ----------------------------------------------------------------------------------------------------------------
--- the online players as a list of {slot, name}, by slot
+-- the world / svět ----------------------------------------------------------------------------------------------------------------
+-- the online players as a list of {slot, name}, by slot / hráči online jako seznam {slot, name}, podle slotu
 function util.online()
   local out = {}
   for slot, name in pairs(wb.player.list()) do out[#out + 1] = {slot = slot, name = name} end
@@ -100,7 +103,7 @@ function util.online()
   return out
 end
 
--- a random town (its id), optionally of a faction
+-- a random town (its id), optionally of a faction / náhodné město (jeho id), případně jen dané frakce
 function util.random_town(faction)
   local towns = {}
   for _, id in ipairs(wb.center.list("town")) do
@@ -110,6 +113,7 @@ function util.random_town(faction)
 end
 
 -- the town, castle or village nearest a party or place (id, distance)
+-- město, hrad nebo vesnice nejblíž družině nebo místu (id, vzdálenost)
 function util.nearest_center(place, kind)
   local best, best_d = nil, math.huge
   for _, id in ipairs(wb.center.list(kind)) do
@@ -120,6 +124,7 @@ function util.nearest_center(place, kind)
 end
 
 -- the online player nearest a party or place (slot, distance), nil when nobody is on the map
+-- hráč online nejblíž družině nebo místu (slot, vzdálenost), nil, když nikdo není na mapě
 function util.nearest_player(place)
   local best, best_d = nil, math.huge
   for slot in pairs(wb.player.list()) do

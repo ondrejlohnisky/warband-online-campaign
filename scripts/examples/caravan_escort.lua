@@ -1,15 +1,21 @@
--- Example: a caravan escort quest (WBMP server Lua, docs/lua_api.md).
+-- Example: a caravan escort quest (Lua API reference: lua_api.en.md).
 -- A player in a town asks /escort: a merchant caravan (Native's kingdom caravan) sets off from there to another town
 -- and the player gets the quest (/quests). The caravan pays when it arrives with the player riding near it; if it is
 -- destroyed or the escort leaves it for too long, the quest fails. One escort per player at a time.
 -- Use it: wb.include("examples/caravan_escort.lua") in scripts\main.lua.
+--
+-- Ukázka: úkol doprovodit karavanu (reference Lua API: lua_api.md).
+-- Hráč ve městě napíše /escort: kupecká karavana (karavana království z Native) vyrazí odtud do jiného města a hráč
+-- dostane úkol (/quests). Karavana zaplatí, když dorazí a hráč jede u ní; když ji zničí nebo ji doprovod nechá
+-- příliš dlouho samotnou, úkol selže. Každý hráč doprovází najednou jen jednu.
+-- Zapnutí: wb.include("examples/caravan_escort.lua") v scripts\main.lua.
 local util = require("lib.util")
 local colors = require("lib.colors")
 
 local QUEST = "escort"
 local REWARD_GOLD, REWARD_XP = 1200, 400
 local NEAR, ARRIVED, MAX_AWAY_HOURS = 5.0, 1.5, 6
-local escorts = {}  -- slot -> {caravan =, to =, name =, away = hours}
+local escorts = {}  -- slot -> {caravan =, to =, name =, away = hours / hodiny bez doprovodu}
 
 local function fail(slot, en, cz)
   local e = escorts[slot]
@@ -52,7 +58,7 @@ wb.on("hour", function()
     if left and left <= ARRIVED and e.away == 0 then
       escorts[slot] = nil
       wb.quest.complete(slot, QUEST)
-      wb.party.remove(e.caravan)  -- it sells its goods in town
+      wb.party.remove(e.caravan)  -- it sells its goods in town / ve městě prodá zboží
     elseif e.away > MAX_AWAY_HOURS then
       fail(slot, "You left the caravan; the merchants hired someone else.", "Opustil jsi karavanu; kupci si najali někoho jiného.")
     end
@@ -69,7 +75,7 @@ wb.on("party_removed", function(party)
   end
 end)
 
-wb.on("player_disconnect", function(p)  -- an escort needs its rider
+wb.on("player_disconnect", function(p)  -- an escort needs its rider / doprovod potřebuje svého jezdce
   local e = escorts[p.slot]
   if not e then return end
   escorts[p.slot] = nil

@@ -1,16 +1,22 @@
--- Example: a town's tax day (WBMP server Lua, docs/lua_api.md).
+-- Example: a town's tax day (Lua API reference: lua_api.en.md).
 -- Every few game days one town holds a tax day for 12 game hours: each player who rides in pays a toll (a share of
--- the purse, at most TOLL_MAX), and the tolls raise the town's prosperity (Native's change_center_prosperity). A player
--- who pays the most that day is named at its end. Moderators start one at once with /taxday [town].
+-- the purse, at most TOLL_MAX), and the tolls raise the town's prosperity (Native's change_center_prosperity). The
+-- player who paid the most that day is named at its end. Moderators start one at once with /taxday [town].
 -- Use it: wb.include("examples/town_tax.lua") in scripts\main.lua.
+--
+-- Ukázka: daňový den ve městě (reference Lua API: lua_api.md).
+-- Každých pár herních dní má jedno město na 12 herních hodin daňový den: každý hráč, který vjede, zaplatí mýto (podíl
+-- z měšce, nejvýš TOLL_MAX), a mýto zvedne prosperitu města (change_center_prosperity z Native). Hráč, který ten den
+-- zaplatil nejvíc, je na konci jmenován. Moderátoři spustí daňový den hned příkazem /taxday [město].
+-- Zapnutí: wb.include("examples/town_tax.lua") v scripts\main.lua.
 local util = require("lib.util")
 local params = require("lib.params")
 local colors = require("lib.colors")
 
 local EVERY_DAYS, LASTS_HOURS = 4, 12
 local TOLL_SHARE, TOLL_MIN, TOLL_MAX = 0.05, 20, 2000
-local PER_PROSPERITY = 1000   -- each 1000 denars of tolls: +1 prosperity
-local tax = nil               -- {town =, name =, ends =, paid = {slot = amount}, total =}
+local PER_PROSPERITY = 1000   -- each 1000 denars of tolls: +1 prosperity / každých 1000 denárů mýta: +1 prosperita
+local tax = nil               -- {town =, name =, ends =, paid = {slot = amount / částka}, total =}
 
 local function start(town)
   if tax then return false end
@@ -59,7 +65,8 @@ wb.on("hour", function(hour)
   elseif not tax and hour % (24 * EVERY_DAYS) == 10 then start() end
 end)
 
-wb.command("taxday", {level = "moderator", usage = "/taxday [town]", help = wb.text("starts a tax day", "spustí daňový den")},
+wb.command("taxday", {level = "moderator", usage = wb.text("/taxday [town]", "/taxday [město]"),
+                      help = wb.text("starts a tax day", "spustí daňový den")},
   function(p, rest)
     local town = rest ~= "" and params.parse("c", rest) or nil
     if rest ~= "" and not town then return false end

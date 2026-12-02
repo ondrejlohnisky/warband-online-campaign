@@ -1,15 +1,21 @@
--- Example: a bounty quest (WBMP server Lua, docs/lua_api.md).
+-- Example: a bounty quest (Lua API reference: lua_api.en.md).
 -- Once a game day a notorious band appears near a random town. Every online player (and everyone who joins while it
 -- lasts) gets the quest; the first player whose battle on the map scatters the band gets the reward (gold and
--- experience on its own character, even when it is offline by then), the others' quests end.
+-- experience on their own character, even when they are offline by then), the others' quests end.
 -- Players see their quests with /quests. Use it: wb.include("examples/bounty_quest.lua") in scripts\main.lua.
+--
+-- Ukázka: úkol s odměnou za bandu (reference Lua API: lua_api.md).
+-- Jednou za herní den se u náhodného města objeví proslulá banda. Každý hráč online (i každý, kdo se mezitím připojí)
+-- dostane úkol; první hráč, jehož bitva na mapě bandu rozežene, dostane odměnu (peníze a zkušenosti své postavě,
+-- i když už je offline), úkoly ostatních skončí.
+-- Hráči vidí své úkoly příkazem /quests. Zapnutí: wb.include("examples/bounty_quest.lua") v scripts\main.lua.
 local util = require("lib.util")
 
 local QUEST = "bounty"
 local REWARD_GOLD, REWARD_XP = 1500, 600
 local TEMPLATE, BANDS = "mountain_bandits", 1
 
-local bounty = nil  -- {party = id, town = name}
+local bounty = nil  -- {party = id, town = name}: the band and its town / banda a její město
 
 local function offer(slot)
   wb.quest.give(slot, QUEST, {
@@ -53,7 +59,7 @@ wb.on("party_removed", function(party, slot)
   if not bounty or party ~= bounty.party then return end
   wb.notify_off()
   if slot > 0 then
-    wb.quest.complete(slot, QUEST)  -- the reward, announced to everybody
+    wb.quest.complete(slot, QUEST)  -- the reward, announced to everybody / odměna, oznámená všem
     close(slot)
   else
     wb.player.broadcast("[Server] " .. wb.text("The band near " .. bounty.town .. " is gone; the bounty lapses.",

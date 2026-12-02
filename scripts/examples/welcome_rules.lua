@@ -1,7 +1,12 @@
--- Example: a welcome message and the server's rules (WBMP server Lua, docs/lua_api.md).
+-- Example: a welcome message and the server's rules (Lua API reference: lua_api.en.md).
 -- A new player gets the rules at once; everybody is greeted by name with the count of their visits (kept in wb.store,
 -- so it survives restarts). /rules shows the rules again, /accept takes them (kept too).
 -- Use it: wb.include("examples/welcome_rules.lua") in scripts\main.lua (it only adds handlers, it replaces nothing).
+--
+-- Ukázka: uvítání a pravidla serveru (reference Lua API: lua_api.md).
+-- Nový hráč hned dostane pravidla; každý je přivítán jménem s počtem svých návštěv (ve wb.store, takže přežije
+-- restart). /rules ukáže pravidla znovu, /accept je přijme (to se pamatuje taky).
+-- Zapnutí: wb.include("examples/welcome_rules.lua") v scripts\main.lua (jen přidává obsluhy, nic nenahrazuje).
 local util = require("lib.util")
 local colors = require("lib.colors")
 

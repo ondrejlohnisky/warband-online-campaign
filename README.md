@@ -8,7 +8,7 @@ a čas plyne, když se někdo hýbe. Bitvy a obléhání hrajete společně a ke
 
 - **Web, stažení a stav vývoje:** <https://wbmp.bestcraft.cz>
 - **Vydání:** záložka [Releases](../../releases) (instalátor hráče a instalátor serveru s kontrolními součty)
-- **Seznam změn:** [CHANGELOG.md](CHANGELOG.md)
+- **Seznam změn:** [CHANGELOG.md](CHANGELOG.md) (česky a anglicky)
 - **Chyby a nápady:** záložka [Issues](../../issues). Přilož prosím `wbmp.log` (je vedle launcheru) a popiš, co se
   stalo a kdy.
 
@@ -29,19 +29,22 @@ Instalátor serveru je na webu i v Releases. Server běží na Windows (i jako s
 (výchozí 7777 a 7240) a z launcheru ho jde nastavit a spustit. Hostitel může serveru přidat vlastní pravidla, události,
 úkoly a příkazy ve skriptech Lua, aniž by hráči cokoli instalovali:
 
-- [Jak napsat skript pro server](docs/scripting.md)
-- [Reference Lua API](docs/lua_api.md)
-- [Hotové skripty](scripts/) (uvítání a pravidla, daňový den, lov odměn, doprovod karavany a další)
+- [Jak napsat skript pro server](docs/cs/scripting.md)
+- [Reference Lua API](docs/cs/lua_api.md)
+- [Hotové skripty](scripts/) (uvítání a pravidla, daňový den, lov odměn, doprovod karavany a další; komentáře
+  česky i anglicky, hráč vidí zprávy v jazyce své hry)
 
 ## Zdrojový kód
 
 Zdrojový kód hry není veřejný. Tento repozitář obsahuje vydání, seznam změn, hlášení chyb a skripty pro hostitele.
 Projekt je neoficiální a s TaleWorlds Entertainment nijak nesouvisí; Mount & Blade a Warband jsou jejich ochranné
-známky. Licence: [LICENSE](LICENSE).
+známky. Licence: [LICENSE](LICENSE) (anglicky, s českým překladem).
 
 ---
 
 ## English
+
+[Česky](#warband-online-campaign) · **English**
 
 The whole Mount & Blade: Warband campaign with friends: one shared world, many lords, everything as in vanilla. Every
 player is a lord of their own (from an impoverished noble to a kingdom of their own); lords, wars, towns and villages
@@ -50,7 +53,7 @@ join a friend's battle while it is running.
 
 - **Website, downloads and development status:** <https://wbmp.bestcraft.cz/en/>
 - **Releases:** the [Releases](../../releases) tab (the player installer and the server installer with checksums)
-- **Changelog:** [CHANGELOG.md](CHANGELOG.md)
+- **Changelog:** [CHANGELOG.md](CHANGELOG.md) (in Czech and English)
 - **Bugs and ideas:** the [Issues](../../issues) tab. Please attach `wbmp.log` (next to the launcher) and describe
   what happened and when.
 
@@ -60,15 +63,24 @@ join a friend's battle while it is running.
 - Windows 10 or 11.
 - The game updates itself after the install; every release is signed.
 
+### Playing
+
+1. Download the player installer from the website or from [Releases](../../releases) and install it.
+2. Start the launcher, pick a server from the list (or enter a friend's address) and connect.
+
 ### Your own server
 
 The server installer is on the website and in Releases. The server runs on Windows (also as a service), opens only the
 UDP ports of the world and of the battles (7777 and 7240 by default), and the launcher can set it up and start it.
 Hosts can add their own rules, events, quests and commands in Lua scripts without the players installing anything:
-[scripting guide](docs/scripting.md) (Czech), [Lua API reference](docs/lua_api.md) (Czech), [ready-made scripts](scripts/).
+
+- [How to write a server script](docs/en/scripting.md)
+- [Lua API reference](docs/en/lua_api.md)
+- [Ready-made scripts](scripts/) (a welcome and rules, a tax day, a bounty hunt, a caravan escort and more; comments
+  in English and Czech, players see the messages in their own game language)
 
 ### Source code
 
 The game's source code is not public. This repository holds the releases, the changelog, bug reports and the scripts
 for hosts. The project is unofficial and not affiliated with TaleWorlds Entertainment; Mount & Blade and Warband are
-their trademarks. License: [LICENSE](LICENSE).
+their trademarks. License: [LICENSE](LICENSE) (in English, with a Czech translation).

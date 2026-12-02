@@ -1,16 +1,23 @@
--- Example: a bounty hunt on players (WBMP server Lua, docs/lua_api.md).
+-- Example: a bounty hunt on players (Lua API reference: lua_api.en.md).
 -- A player puts a price on another one's head with /bounty name amount: the money leaves the payer's purse at once and
 -- adds to the bounty. When the hunted player's side loses a battle against players (PvP), the players of the winning
 -- side share the bounty. The bounties are kept in wb.store (over restarts); /bounties lists them.
 -- Use it: wb.include("examples/bounty_hunt.lua") in scripts\main.lua.
+--
+-- Ukázka: lov odměn za hráče (reference Lua API: lua_api.md).
+-- Hráč vypíše odměnu za hlavu jiného hráče příkazem /bounty jméno částka: peníze mu hned odejdou z měšce a přičtou se
+-- k odměně. Když strana hledaného hráče prohraje bitvu proti hráčům (PvP), hráči vítězné strany si odměnu rozdělí.
+-- Odměny jsou ve wb.store (přežijí restart); /bounties je vypíše.
+-- Zapnutí: wb.include("examples/bounty_hunt.lua") v scripts\main.lua.
 local util = require("lib.util")
 local params = require("lib.params")
 local colors = require("lib.colors")
 
 local MIN, MAX = 100, 100000
-local bounties = wb.store.ns("bounty_hunt")  -- <lowercase name> = {name =, amount =}
+local bounties = wb.store.ns("bounty_hunt")  -- <name in lowercase / jméno malými písmeny> = {name =, amount =}
 
-wb.command("bounty", {usage = "/bounty name amount", help = wb.text("a price on a player's head", "odměna za hlavu hráče")},
+wb.command("bounty", {usage = wb.text("/bounty name amount", "/bounty jméno částka"),
+                      help = wb.text("a price on a player's head", "odměna za hlavu hráče")},
   function(p, rest)
     local target, amount = params.parse("Pi", rest)
     if not target or not amount then return false end
@@ -19,7 +26,8 @@ wb.command("bounty", {usage = "/bounty name amount", help = wb.text("a price on 
     if amount < MIN or amount > MAX then
       return util.tell(p.slot, "The amount is " .. MIN .. " to " .. MAX .. ".", "Částka je " .. MIN .. " až " .. MAX .. ".", colors.red)
     end
-    -- the world's copy of the purse is seconds old; the client takes only what is there (wbmp_gold_add)
+    -- the world's copy of the purse is seconds old; the player's game takes only what is there (wbmp_gold_add)
+    -- kopie měšce ve světě je pár sekund stará; hra hráče vezme jen tolik, kolik tam je (wbmp_gold_add)
     if (wb.player.gold(p.slot) or 0) < amount then
       return util.tell(p.slot, "You do not have that much.", "Tolik nemáš.", colors.red)
     end

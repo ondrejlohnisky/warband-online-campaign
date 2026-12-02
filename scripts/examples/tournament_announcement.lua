@@ -1,12 +1,18 @@
--- Example: a tournament announcer (WBMP server Lua, docs/lua_api.md).
+-- Example: a tournament announcer (Lua API reference: lua_api.en.md).
 -- Each game week the server announces a tournament in a random town two days ahead, reminds the players the day
 -- before, and on the day sends a merchant caravan with the prize goods there (Native's kingdom caravan). Native's own
 -- tournaments and the arena work as in vanilla; this only gives the players a date and a place to meet.
 -- Use it: wb.include("examples/tournament_announcement.lua") in scripts\main.lua (it only adds handlers).
+--
+-- Ukázka: ohlašovatel turnaje (reference Lua API: lua_api.md).
+-- Každý herní týden server ohlásí turnaj v náhodném městě dva dny předem, den předem hráčům připomene a v den turnaje
+-- tam pošle kupeckou karavanu s cenami (karavana království z Native). Turnaje a aréna z Native fungují jako ve
+-- vanille; skript hráčům jen dává datum a místo, kde se sejít.
+-- Zapnutí: wb.include("examples/tournament_announcement.lua") v scripts\main.lua (jen přidává obsluhy).
 local util = require("lib.util")
 
 local WEEK = 24 * 7
-local tournament = nil  -- {town = id, name = text, day = game hour}
+local tournament = nil  -- {town = id, name = text, day = game hour / herní hodina turnaje}
 
 local function announce()
   local town = util.random_town()
@@ -23,7 +29,7 @@ wb.on("hour", function(hour)
     wb.player.broadcast("[Server] " .. wb.text("Tomorrow: the tournament in " .. tournament.name .. ".",
                                                "Zítra: turnaj v " .. tournament.name .. "."))
   elseif tournament and hour >= tournament.day then
-    wb.party.spawn("kingdom_caravan_party", 1, tournament.town)  -- the prize goods arrive
+    wb.party.spawn("kingdom_caravan_party", 1, tournament.town)  -- the prize goods arrive / přijedou ceny
     wb.notify(wb.text("The tournament in " .. tournament.name .. " begins today!",
                       "Turnaj v " .. tournament.name .. " začíná dnes!"))
     tournament = nil

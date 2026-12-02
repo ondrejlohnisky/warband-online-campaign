@@ -1,4 +1,11 @@
-# Changelog / Seznam změn
+# Seznam změn / Changelog
+
+Každá verze česky a anglicky. / Every version in Czech and English.
+
+## 0.56 (2026-12-02)
+
+- Server po restartu znovu otevře port světa i na pomalém PC (dřív se po restartu nebo aktualizaci nikdo nepřipojil). Prohra hráčů ve společné bitvě a PvP v poli: rytíři u banditů, útěk poraženého podle Native, zajatci pro vítěze se Správou zajatců. Návod ke skriptům, reference Lua API a ukázkové skripty česky i anglicky.
+- *EN:* The server opens its world port again after a restart even on a slow PC (before, nobody could connect after a restart or an update). Players losing a joint battle and field PvP: knights with bandits, the loser escapes as in Native, prisoners for a winner with Prisoner Management. The scripting guide, the Lua API reference and the example scripts in Czech and English.
 
 ## 0.55 (2026-12-02)
 

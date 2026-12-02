@@ -1,8 +1,10 @@
 # Skripty serveru v Lua: reference
 
+**Česky** · [English](../en/lua_api.md)
+
 Lua je skriptovací jazyk serveru Warband Online Campaign, obdoba Pawn v SA-MP: herní režimy, události, úkoly a
 příkazy bez překladu čehokoli. Tato stránka popisuje každou událost a každou funkci a říká, co jde a co ne.
-Krátký návod pro začátek: [scripting.md](scripting.md).
+Krátký návod pro začátek: [Jak napsat skript pro server](scripting.md).
 
 Stav položek v tabulkách:
 

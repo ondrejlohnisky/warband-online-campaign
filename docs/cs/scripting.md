@@ -1,5 +1,7 @@
 # Jak napsat skript pro server
 
+**Česky** · [English](../en/scripting.md)
+
 Návod pro hostitele serveru Warband Online Campaign. Skripty v jazyce Lua přidají serveru vlastní pravidla, události,
 úkoly a příkazy, aniž by hráči cokoli instalovali. Kdo zná SA-MP, najde tu obdobu Pawn: herní režim (`main.lua`) a
 filterscripty (`examples`). Všechny události a funkce popisuje [lua_api.md](lua_api.md).
@@ -50,7 +52,8 @@ end)
 ```lua
 local params = require("lib.params")
 
-wb.command("reward", {level = "admin", usage = "/reward jméno částka", help = "odměna hráči"},
+wb.command("reward", {level = "admin", usage = wb.text("/reward name amount", "/reward jméno částka"),
+                      help = wb.text("a reward for a player", "odměna hráči")},
   function(player, rest)
     local who, amount = params.parse("pi", rest)   -- hráč online a celé číslo
     if not who then return false end               -- false: ukáže se "Použití: /reward jméno částka"

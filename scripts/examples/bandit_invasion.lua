@@ -1,16 +1,22 @@
--- Example: a bandit invasion (WBMP server Lua, docs/lua_api.md).
+-- Example: a bandit invasion (Lua API reference: lua_api.en.md).
 -- Every few game days bandit bands gather around a random town; the world gets a notice (players who join later see
 -- it too), the players who scatter a band are named, and after two game days the rest leave again.
 -- Use it: add wb.include("examples/bandit_invasion.lua") to scripts\main.lua (it only adds handlers: wb.on, wb.command).
 -- /reload loads it again without a restart. Moderators and admins start one at once with /invasion.
+--
+-- Ukázka: nájezd banditů (reference Lua API: lua_api.md).
+-- Každých pár herních dní se kolem náhodného města srotí bandy banditů; svět dostane oznámení (uvidí ho i hráči, kteří
+-- se připojí později), hráči, kteří bandu rozeženou, jsou jmenováni, a po dvou herních dnech zbytek zase odtáhne.
+-- Zapnutí: do scripts\main.lua přidej wb.include("examples/bandit_invasion.lua") (jen přidává obsluhy: wb.on,
+-- wb.command). /reload ho načte znovu bez restartu. Moderátoři a admini spustí nájezd hned příkazem /invasion.
 local util = require("lib.util")
 
-local EVERY_HOURS = 24 * 5    -- a new invasion every 5 game days
-local LASTS_HOURS = 48        -- the bands left after 2 game days go away
+local EVERY_HOURS = 24 * 5    -- a new invasion every 5 game days / nový nájezd každých 5 herních dní
+local LASTS_HOURS = 48        -- the bands left after 2 game days go away / bandy, které zbydou po 2 dnech, odtáhnou
 local BANDS_PER_INVASION = 4
 local BANDS = {"forest_bandits", "mountain_bandits", "steppe_bandits", "taiga_bandits", "sea_raiders", "desert_bandits"}
 
-local invasion = nil          -- {town = id, parties = {id = true}, left = n, ends = game hour}
+local invasion = nil          -- {town = id, parties = {id = true}, left = n, ends = game hour / herní hodina konce}
 
 local function finish(why_en, why_cz)
   if not invasion then return end
