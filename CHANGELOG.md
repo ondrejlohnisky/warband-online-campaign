@@ -1,5 +1,10 @@
 # Changelog / Seznam změn
 
+## 0.54 (2026-12-02)
+
+- Launcher je zase kompaktní: je nižší než dřív a na menší obrazovce si sám zkrátí seznam serverů, aby se vešel celý. Odkazy na web a GitHub jsou u řádku hry, Připojit vedle PINu, zobrazení a jazyk na jednom řádku.
+- *EN:* The launcher is compact again: it is shorter than before and on a smaller screen it shortens the server list by itself so that it fits whole. The web and GitHub links are on the game's line, Connect beside the PIN, display and language on one row.
+
 ## 0.53 (2026-12-02)
 
 - Verze 0.53: nový, hezčí launcher. Heslo serveru zadáš až při připojení a launcher si ho pamatuje pro každý server zvlášť, a je v něm odkaz na náš GitHub. Lordi už nepropadají hromadné zradě: postihy, za které nemohou (léno dostal jiný, král obvinil jiného lorda, chybějící léno), srazí vztah s králem nanejvýš na -40. Opravený český text úkolu zajmout lorda. Aktualizujte hru i server.
