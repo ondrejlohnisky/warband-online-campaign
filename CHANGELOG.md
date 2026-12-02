@@ -1,5 +1,10 @@
 # Changelog / Seznam změn
 
+## 0.53 (2026-12-02)
+
+- Verze 0.53: nový, hezčí launcher. Heslo serveru zadáš až při připojení a launcher si ho pamatuje pro každý server zvlášť, a je v něm odkaz na náš GitHub. Lordi už nepropadají hromadné zradě: postihy, za které nemohou (léno dostal jiný, král obvinil jiného lorda, chybějící léno), srazí vztah s králem nanejvýš na -40. Opravený český text úkolu zajmout lorda. Aktualizujte hru i server.
+- *EN:* Version 0.53: a new, nicer launcher. You enter a server's password only when you connect, the launcher remembers it for each server, and it links to our GitHub. Lords no longer fall into mass treason: penalties that are not their fault (a fief given to someone else, the king indicting another lord, a missing fief) lower their relation with the king to -40 at most. Fixed the Czech text of the capture-a-lord quest. Update both the game and the server.
+
 ## 0.52 (2026-12-02)
 
 - Verze 0.52: lordi už kvůli chybějícímu lénu nezradí hromadně. Postih za léno, které nedostali, je nanejvýš -40, offline hráč už neblokuje přidělování lén ani volbu maršála a AI neobviňuje vazaly hráčského krále. Při sesednutí v ulicích už postava neleží na zemi dvakrát a do ulic a vesnic se vjíždí na koni jako ve vanille. Hra si zapisuje, proč se zavřelo okno (třeba po Alt+Tab). Aktualizujte hru i server.
