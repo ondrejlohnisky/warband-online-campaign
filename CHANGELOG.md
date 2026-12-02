@@ -1,5 +1,10 @@
 # Changelog / Seznam změn
 
+## 0.55 (2026-12-02)
+
+- Lordi si pamatují společnou bitvu: spojenec ti po vítězství poděkuje a při dalším rozhovoru na ni vzpomene, i po obléhání. Uchazečka o trůn funguje v co-opu (vzpoura na světě, padlé království si ji ponechá). Opraven pád hry při zavírání.
+- *EN:* Lords remember a battle fought together: an ally thanks you after the victory and recalls it when you next talk, sieges too. The pretender to the throne works in co-op (the rebellion runs on the world, a fallen kingdom keeps its pretender). Fixed a crash when closing the game.
+
 ## 0.54 (2026-12-02)
 
 - Launcher je zase kompaktní: je nižší než dřív a na menší obrazovce si sám zkrátí seznam serverů, aby se vešel celý. Odkazy na web a GitHub jsou u řádku hry, Připojit vedle PINu, zobrazení a jazyk na jednom řádku.
