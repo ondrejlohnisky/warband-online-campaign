@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.58 (2026-12-02)
+
+- Server zapisuje, jak a proč skončila bitevní instance, a podrobné ztráty v bitvách po jednotkách. Pomůže rychle najít příčinu chyb.
+- *EN:* The server logs how and why a battle instance ended and each unit's losses in battles, to find the cause of bugs faster.
+
 ## 0.57 (2026-12-02)
 
 - Názvy družin, poznámky o lordech a zprávy světa vidí každý hráč ve vanilla jazyce své hry (čeština i angličtina na jednom serveru). Anglické texty prošly kontrolou. Opravy testů a serveru.
