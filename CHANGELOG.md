@@ -1,5 +1,10 @@
 # Changelog / Seznam změn
 
+## 0.52 (2026-12-02)
+
+- Verze 0.52: lordi už kvůli chybějícímu lénu nezradí hromadně. Postih za léno, které nedostali, je nanejvýš -40, offline hráč už neblokuje přidělování lén ani volbu maršála a AI neobviňuje vazaly hráčského krále. Při sesednutí v ulicích už postava neleží na zemi dvakrát a do ulic a vesnic se vjíždí na koni jako ve vanille. Hra si zapisuje, proč se zavřelo okno (třeba po Alt+Tab). Aktualizujte hru i server.
+- *EN:* Version 0.52: lords no longer defect en masse over a missing fief. The penalty for a fief they did not get is at most -40, an offline player no longer blocks fief grants or the marshal vote, and the AI no longer indicts a player king's vassals. Dismounting in the streets no longer leaves a second body lying on the ground, and you ride into streets and villages as in vanilla. The game logs why its window closed (for example after Alt+Tab). Update both the game and the server.
+
 ## 0.51 (2026-12-01)
 
 - Dílny ve městech jsou pronajaté na 120 dní: nájem prodloužíš rozhovorem s mistrem dílny, po vypršení dílna zanikne a město je volné pro ostatní. Nejvýš 5 dílen na hráče.
