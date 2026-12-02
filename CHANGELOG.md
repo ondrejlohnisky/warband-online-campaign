@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.57 (2026-12-02)
+
+- Názvy družin, poznámky o lordech a zprávy světa vidí každý hráč ve vanilla jazyce své hry (čeština i angličtina na jednom serveru). Anglické texty prošly kontrolou. Opravy testů a serveru.
+- *EN:* Party names, notes about lords and world messages appear to each player in their own game's vanilla language (Czech and English on one server). English texts reviewed. Test and server fixes.
+
 ## 0.56 (2026-12-02)
 
 - Server po restartu znovu otevře port světa i na pomalém PC (dřív se po restartu nebo aktualizaci nikdo nepřipojil). Prohra hráčů ve společné bitvě a PvP v poli: rytíři u banditů, útěk poraženého podle Native, zajatci pro vítěze se Správou zajatců. Návod ke skriptům, reference Lua API a ukázkové skripty česky i anglicky.
