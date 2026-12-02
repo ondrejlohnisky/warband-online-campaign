@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.59 (2026-12-03)
+
+- Tlačítko Stáhnout na webu dává malý stálý instalátor, který vždy stáhne nejnovější verzi. Windows SmartScreen tak bude časem varovat méně.
+- *EN:* The website's Download button gives a small, unchanging installer that always downloads the newest version, so Windows SmartScreen will warn less over time.
+
 ## 0.58 (2026-12-02)
 
 - Server zapisuje, jak a proč skončila bitevní instance, a podrobné ztráty v bitvách po jednotkách. Pomůže rychle najít příčinu chyb.
