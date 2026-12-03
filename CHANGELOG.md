@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.60 (2026-12-03)
+
+- Server se po aktualizaci už neptá znovu na povolení ve Windows Firewallu.
+- *EN:* The server no longer asks for Windows Firewall permission again after an update.
+
 ## 0.59 (2026-12-03)
 
 - Tlačítko Stáhnout na webu dává malý stálý instalátor, který vždy stáhne nejnovější verzi. Windows SmartScreen tak bude časem varovat méně.
