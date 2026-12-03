@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.64 (2026-12-03)
+
+- Hra jde ovládat i přes vzdálenou plochu (RDP): kolečko myši už samo nepřepíná zbraně a kamera na mapě i pohled v bitvě poslouchají myš.
+- *EN:* The game can be controlled over Remote Desktop (RDP): the mouse wheel no longer keeps switching weapons, and the map camera and the battle view follow the mouse.
+
 ## 0.63 (2026-12-03)
 
 - Postel v hospodě: hlava leží na polštáři. Hosté v hospodě si sedají ve všech hrách na stejná místa. Ztráty posily ve společné bitvě sedí i u mužů, které lord během bitvy vylepšil. Spolehlivější testy před verzí 1.0.
