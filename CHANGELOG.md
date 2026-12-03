@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.63 (2026-12-03)
+
+- Postel v hospodě: hlava leží na polštáři. Hosté v hospodě si sedají ve všech hrách na stejná místa. Ztráty posily ve společné bitvě sedí i u mužů, které lord během bitvy vylepšil. Spolehlivější testy před verzí 1.0.
+- *EN:* Tavern bed: the head rests on the pillow. Tavern guests take the same seats in every player's game. A reinforcement's losses in a joint battle are right even for men its lord upgraded during the battle. More reliable tests before 1.0.
+
 ## 0.62 (2026-12-03)
 
 - Postel v hospodě: lehnete si a léčíte se s časem světa (plné zdraví zhruba za 8 herních hodin, cena jako čekání ve městě, ve vlastním městě zdarma). Družina po zastavení znovu hledá cestu po mapě a nejede rovně do hor. Hra se připojuje k serveru rovnou z načítací obrazovky, s názvem serveru, průběhem a počtem hráčů.
