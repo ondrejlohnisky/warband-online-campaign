@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.62 (2026-12-03)
+
+- Postel v hospodě: lehnete si a léčíte se s časem světa (plné zdraví zhruba za 8 herních hodin, cena jako čekání ve městě, ve vlastním městě zdarma). Družina po zastavení znovu hledá cestu po mapě a nejede rovně do hor. Hra se připojuje k serveru rovnou z načítací obrazovky, s názvem serveru, průběhem a počtem hráčů.
+- *EN:* A tavern's bed: lie down and heal with the world's clock (full health in about 8 game hours, priced like waiting in a town, free in your own town). After a stop your party looks for a path on the map again instead of riding straight into the mountains. The game joins the server straight from the loading screen, showing the server's name, the progress and the players online.
+
 ## 0.61 (2026-12-03)
 
 - Animační studio umí nahradit akce Native vlastními animacemi (i u koní). Instalátory a programy mají jednotného vydavatele (Ondřej Lohniský) a informace o verzi.
