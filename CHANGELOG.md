@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.61 (2026-12-03)
+
+- Animační studio umí nahradit akce Native vlastními animacemi (i u koní). Instalátory a programy mají jednotného vydavatele (Ondřej Lohniský) a informace o verzi.
+- *EN:* The animation studio can replace Native actions with our own animations (horses too). Installers and programs have one publisher (Ondřej Lohniský) and version details.
+
 ## 0.60 (2026-12-03)
 
 - Server se po aktualizaci už neptá znovu na povolení ve Windows Firewallu.
