@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.65 (2026-12-04)
+
+- Smlouvy mezi hráči mají účinky: útok na partnera smlouvy se nejdřív zeptá, porušení stojí i čest, vypovězená smlouva platí ještě jeden herní den, spojenec se může vždy přidat do tvé bitvy, je vidět na mapě a v seznamu hráčů. Scénky s druhým hráčem (přípitek, úklona, podání ruky, objetí, polibek) zvedají vztah mezi hráči; úklona jde i před hráčem a v hospodě.
+- *EN:* Treaties between players have effects: attacking a treaty partner asks first, breaking a treaty also costs honour, an ended treaty holds for one more game day, an ally can always join your battle and is shown on the map and in the player list. Scenes with another player (toast, bow, handshake, embrace, kiss) raise the relation between the players; the bow works for a player and in a tavern too.
+
 ## 0.64 (2026-12-03)
 
 - Hra jde ovládat i přes vzdálenou plochu (RDP): kolečko myši už samo nepřepíná zbraně a kamera na mapě i pohled v bitvě poslouchají myš.
