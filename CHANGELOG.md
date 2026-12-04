@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.66 (2026-12-04)
+
+- Rozhovor dvou hráčů nabízí totéž co rozhovor s lordem: všechny možnosti Native na svých místech (i Chci se tě na něco zeptat, rady vazalovi, rozkazy maršála, válka a mír mezi králi). Druhý hráč odpovídá sám, rozkaz přijme nebo odmítne s důsledky jako v Native. Aktualizujte hru i server.
+- *EN:* The talk of two players offers the same as a talk with a lord: all of Native's options in their places (including I want to ask you something, advice to a vassal, a marshal's orders, war and peace between kings). The other player answers himself and accepts or refuses an order with Native's consequences. Update both the game and the server.
+
 ## 0.65 (2026-12-04)
 
 - Smlouvy mezi hráči mají účinky: útok na partnera smlouvy se nejdřív zeptá, porušení stojí i čest, vypovězená smlouva platí ještě jeden herní den, spojenec se může vždy přidat do tvé bitvy, je vidět na mapě a v seznamu hráčů. Scénky s druhým hráčem (přípitek, úklona, podání ruky, objetí, polibek) zvedají vztah mezi hráči; úklona jde i před hráčem a v hospodě.
