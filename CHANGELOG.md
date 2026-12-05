@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.67 (2026-12-05)
+
+- Společné bitvy a souboje se načítají spolehlivě: připojení se při potížích zopakuje a návrat po prohrané bitvě už nevisí. Nový příkaz admina /wipe ano: svět začne znovu jako nová kampaň, hráči si nechají postavy (vlastnosti, úroveň, věci, peníze, vojáky a společníky v družině); starý svět se zazálohuje. Hráči uvnitř města, hradu nebo vesnice jsou vidět v posádce a AI je tam nenapadne. Po odchodu ze služby krále svět už znovu nenastaví válku s jeho nepřáteli; admin /peace funguje i pro hráče bez království. Po prohrané bitvě hra oznámí, kteří společníci padli do zajetí nebo utekli. Jméno družiny na mapě se mění s titulem. Hosté v hospodě nesedají nahoře u postelí. Opravy českých textů Native. Aktualizujte hru i server.
+- *EN:* Joint battles and duels load reliably: the join is retried on trouble and the return after a lost battle no longer hangs. New admin command /wipe yes: the world starts again as a new campaign and the players keep their characters (attributes, level, items, money, troops and companions in the party); the old world is backed up. Players inside a town, castle or village are shown in its garrison and the AI does not attack them there. After leaving a king's service the world no longer sets war with his enemies again; the admin's /peace works for players without a kingdom too. After a lost battle the game tells which companions were captured or fled. The party's name on the map follows the title. Guests in the tavern no longer sit upstairs by the beds. Fixes of Native's Czech texts. Update both the game and the server.
+
 ## 0.66 (2026-12-04)
 
 - Rozhovor dvou hráčů nabízí totéž co rozhovor s lordem: všechny možnosti Native na svých místech (i Chci se tě na něco zeptat, rady vazalovi, rozkazy maršála, válka a mír mezi králi). Druhý hráč odpovídá sám, rozkaz přijme nebo odmítne s důsledky jako v Native. Aktualizujte hru i server.
