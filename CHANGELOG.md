@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.70 (2026-12-05)
+
+- Úder na spojence ve společné bitvě už nezraní útočníka (dřív se hráč zranil vlastním úderem do svého vojáka nebo spoluhráče). Rozhovor dvou hráčů: verbování do vlastního království a předání vojáků jsou ověřené testy, česká věta přísahy novému králi dává smysl.
+- *EN:* Striking an ally in a joint battle no longer hurts the striker (a player used to get hurt by his own blow on his soldier or fellow player). The talk of two players: recruiting into your realm and handing over troops are verified by tests, and the Czech oath to a new king reads right.
+
 ## 0.69 (2026-12-05)
 
 - Server umí vlastní animace a scénky: hostitel je připraví v přiloženém AnimStudiu a hráči je dostanou se serverem. Scénka dvou postav hraje každému z páru jeho vlastní animaci. Po /wipe hráčům zůstanou peníze, vojáci, společníci, sláva i čest.
