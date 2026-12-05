@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.69 (2026-12-05)
+
+- Server umí vlastní animace a scénky: hostitel je připraví v přiloženém AnimStudiu a hráči je dostanou se serverem. Scénka dvou postav hraje každému z páru jeho vlastní animaci. Po /wipe hráčům zůstanou peníze, vojáci, společníci, sláva i čest.
+- *EN:* A server can have its own animations and scenes: the host prepares them in the bundled AnimStudio and the players get them with the server. A scene of two characters plays each partner their own animation. After /wipe the players keep their money, troops, companions, renown and honour.
+
 ## 0.68 (2026-12-05)
 
 - Opraveny vzácný pád hry při Esc → Ukončit a opětovné spuštění bitevní instance dřív, než stará doběhne. České texty Native teď doplňují jména a místa, která dřív vynechávaly (dopisy, dlužník, karavana, výkaz žoldu).
