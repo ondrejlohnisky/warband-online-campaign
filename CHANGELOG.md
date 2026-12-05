@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.68 (2026-12-05)
+
+- Opraveny vzácný pád hry při Esc → Ukončit a opětovné spuštění bitevní instance dřív, než stará doběhne. České texty Native teď doplňují jména a místa, která dřív vynechávaly (dopisy, dlužník, karavana, výkaz žoldu).
+- *EN:* Fixed a rare game crash on Esc → Quit, and a battle instance being started again before the old one had ended. Native's Czech lines now name the places and people they used to leave out.
+
 ## 0.67 (2026-12-05)
 
 - Společné bitvy a souboje se načítají spolehlivě: připojení se při potížích zopakuje a návrat po prohrané bitvě už nevisí. Nový příkaz admina /wipe ano: svět začne znovu jako nová kampaň, hráči si nechají postavy (vlastnosti, úroveň, věci, peníze, vojáky a společníky v družině); starý svět se zazálohuje. Hráči uvnitř města, hradu nebo vesnice jsou vidět v posádce a AI je tam nenapadne. Po odchodu ze služby krále svět už znovu nenastaví válku s jeho nepřáteli; admin /peace funguje i pro hráče bez království. Po prohrané bitvě hra oznámí, kteří společníci padli do zajetí nebo utekli. Jméno družiny na mapě se mění s titulem. Hosté v hospodě nesedají nahoře u postelí. Opravy českých textů Native. Aktualizujte hru i server.
