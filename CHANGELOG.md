@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.73 (2026-12-06)
+
+- Lordi a dámy si pamatují každého hráče zvlášť (svolení k námluvám, slíbené léno, poslední rozhovor). Království uspořádá hostinu ke svatbě hráče s dámou nebo lordem. Léno se hlasováním rozděluje mezi všechny hráče-vazaly, ne jen jednoho. Obléhání s maršálem počítá i s hráčem. Léno pro hráče už nespouští žárlivost lordů. Útěk z vězení jako následovník postaví hráče na nádvoří. Offline hráč dostane po návratu všechny zprávy, které mění jeho hru.
+- *EN:* Lords and ladies remember each player separately (courtship permission, a promised fief, the last talk). The realm holds a feast for a player's wedding to a lady or lord. A fief vote weighs every player vassal, not just one. A siege with the marshal counts the player in. A fief for a player no longer makes lords jealous. Escaping from prison as a follower puts the player in the courtyard. An offline player gets every message that changes his game when he returns.
+
 ## 0.72 (2026-12-06)
 
 - Hráč, který prohraje obranu hradu nebo města proti útoku AI, už nepřijde o družinu (dřív ji simulace Native odstranila a hra hlásila Invalid Party ID). Obléhání se nezasekne, když poslední obránce stojí mimo cestu útočníků: zbytek zálohy přijde hned a útočníci AI jdou po obráncích.
