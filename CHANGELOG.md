@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.71 (2026-12-06)
+
+- Obléhací věž dojede k hradbám i s velkou armádou (útočníci počkají, než se přisune). Společná bitva končí jako ve vanille: hláška a odchod Tabem (nejvýš 60 s). Útěk z hradního žaláře postaví hráče na nádvoří. Úkol na záchranu vězně se zruší, když vězně propustí někdo jiný. Opravené české texty (UNRECOGNIZED TOKEN ve správě vesnice). Výchozí obtížnost serveru: zranění hráče 1/4, AI v kampani průměrná.
+- *EN:* The siege tower reaches the walls even with a large army (the attackers wait until it is in place). A joint battle ends as in vanilla: a message and leaving with Tab (at most 60 s). Escaping from a castle dungeon puts the player in the courtyard. A rescue quest is cancelled when someone else frees the prisoner. Fixed Czech texts (UNRECOGNIZED TOKEN when managing a village). The server's default difficulty: damage to the player 1/4, campaign AI average.
+
 ## 0.70 (2026-12-05)
 
 - Úder na spojence ve společné bitvě už nezraní útočníka (dřív se hráč zranil vlastním úderem do svého vojáka nebo spoluhráče). Rozhovor dvou hráčů: verbování do vlastního království a předání vojáků jsou ověřené testy, česká věta přísahy novému králi dává smysl.
