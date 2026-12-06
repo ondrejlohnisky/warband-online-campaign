@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.72 (2026-12-06)
+
+- Hráč, který prohraje obranu hradu nebo města proti útoku AI, už nepřijde o družinu (dřív ji simulace Native odstranila a hra hlásila Invalid Party ID). Obléhání se nezasekne, když poslední obránce stojí mimo cestu útočníků: zbytek zálohy přijde hned a útočníci AI jdou po obráncích.
+- *EN:* A player who loses the defence of a castle or town against an AI assault no longer loses his party (Native's simulation used to remove it and the game reported Invalid Party ID). A siege no longer stalls when the last defender stands out of the attackers' way: the rest of the reserve comes at once and the AI attackers go for the defenders.
+
 ## 0.71 (2026-12-06)
 
 - Obléhací věž dojede k hradbám i s velkou armádou (útočníci počkají, než se přisune). Společná bitva končí jako ve vanille: hláška a odchod Tabem (nejvýš 60 s). Útěk z hradního žaláře postaví hráče na nádvoří. Úkol na záchranu vězně se zruší, když vězně propustí někdo jiný. Opravené české texty (UNRECOGNIZED TOKEN ve správě vesnice). Výchozí obtížnost serveru: zranění hráče 1/4, AI v kampani průměrná.
