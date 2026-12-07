@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.74 (2026-12-07)
+
+- Ve společných bitvách velí AI taktikou Native a zkušenosti se dělí jako v Native. Nová postava začíná jako nová hra Native (čest, království, štěstí). Obléhání počítá s hráčem uvnitř hradu. Úkol doručit zprávu vězni: vězeň neuteče. Placený doprovod karavany funguje jako v Native. Mistr dílny řekne, jaké suroviny potřebuje. V turnaji bojují jen přihlášení hráči a jejich druzi. Oprava: rozhovor s postavou pod postelí o patro výš už nepřesune hráče do postele. Hráči i server musí aktualizovat společně.
+- *EN:* In joint battles the AI commands with Native's tactics and experience is shared as in Native. A new character starts as Native's new game (honour, kingdom, luck). A siege counts a player inside the castle. Message to a prisoner: the prisoner does not escape. Paid caravan escort works as in Native. A workshop master tells which raw materials he needs. Only players who signed up, and their companions, fight in a tournament. Fix: talking to someone below a bed one floor up no longer moves the player into the bed. Players and the server must update together.
+
 ## 0.73 (2026-12-06)
 
 - Lordi a dámy si pamatují každého hráče zvlášť (svolení k námluvám, slíbené léno, poslední rozhovor). Království uspořádá hostinu ke svatbě hráče s dámou nebo lordem. Léno se hlasováním rozděluje mezi všechny hráče-vazaly, ne jen jednoho. Obléhání s maršálem počítá i s hráčem. Léno pro hráče už nespouští žárlivost lordů. Útěk z vězení jako následovník postaví hráče na nádvoří. Offline hráč dostane po návratu všechny zprávy, které mění jeho hru.
