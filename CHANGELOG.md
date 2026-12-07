@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.76 (2026-12-08)
+
+- Opravený pád hry hned po připojení k serveru (družina se dopočítala mimo mapu, chyba z 0.75). Společnice a společníci odcházejí z družiny správně i pro ostatní hráče. Vanilla opravy: deník úkolu Připoj se k vojsku píše, kam maršál táhne, nové tlupy lupičů patří k úkolu, lordi berou v potaz tvou čest, přijdou hlášky o změnách vztahu a cti, komentář lorda k tvé radě dostaneš jen ty a mír ukončí obléhání všem hráčům obou království. Rychlejší velké bitvy a odchod z vyhrané bitvy o 4 s dřív. Hráči i server musí aktualizovat společně.
+- *EN:* Fixed a crash right after joining a server (a party extrapolated off the map, a bug of 0.75). Companions leaving a party is seen by the other players too. Vanilla fixes: the quest notes of Report to the army say where the marshal goes, new looter bands belong to the quest, lords weigh your honour, messages about relation and honour changes arrive, a lord's comment on your advice reaches only you, and peace ends sieges for every player of both kingdoms. Faster big battles and leaving a won battle 4 s sooner. Players and the server must update together.
+
 ## 0.75 (2026-12-07)
 
 - Klávesa V „Uhněte!“: spojenečtí AI vojáci v bitvě uhnou z cesty a u paty žebříku má hráč přednost. Postava hráče má ve společné bitvě stejné vlastnosti, dovednosti, rychlost útoku a modifikátory zbraní a koní jako v Native, i společníci a lordi. Síla družin lordů a banditů roste s průměrnou úrovní všech postav na serveru. Offline hráč v obléhaném lénu vyjede ven i při obléhání hráčem. Plynulejší mapa (o 80 % méně dat, bez pravidelného zasekávání) a rychlejší ukládání světa. Instance serveru se už samy nevypínají. Menu žaláře jmenuje uvězněné lordy. Launcher řekne, když hru nepustí Steam. Hráči i server musí aktualizovat společně.
