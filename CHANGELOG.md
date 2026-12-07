@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.75 (2026-12-07)
+
+- Klávesa V „Uhněte!“: spojenečtí AI vojáci v bitvě uhnou z cesty a u paty žebříku má hráč přednost. Postava hráče má ve společné bitvě stejné vlastnosti, dovednosti, rychlost útoku a modifikátory zbraní a koní jako v Native, i společníci a lordi. Síla družin lordů a banditů roste s průměrnou úrovní všech postav na serveru. Offline hráč v obléhaném lénu vyjede ven i při obléhání hráčem. Plynulejší mapa (o 80 % méně dat, bez pravidelného zasekávání) a rychlejší ukládání světa. Instance serveru se už samy nevypínají. Menu žaláře jmenuje uvězněné lordy. Launcher řekne, když hru nepustí Steam. Hráči i server musí aktualizovat společně.
+- *EN:* The V key shouts "Make way!": allied AI soldiers step aside in battle and the player goes first at a ladder's foot. In joint battles the player's character has the same attributes, skills, attack speed and weapon and horse modifiers as in Native, companions and lords too. Lords' and bandits' parties grow with the average level of all characters on the server. An offline player parked in a besieged fief rides out also when a player besieges it. A smoother map (80 % less data, no regular stutter) and faster world saves. Server instances no longer close by themselves. The dungeon menu names the imprisoned lords. The launcher says when Steam does not let the game start. Players and the server must update together.
+
 ## 0.74 (2026-12-07)
 
 - Ve společných bitvách velí AI taktikou Native a zkušenosti se dělí jako v Native. Nová postava začíná jako nová hra Native (čest, království, štěstí). Obléhání počítá s hráčem uvnitř hradu. Úkol doručit zprávu vězni: vězeň neuteče. Placený doprovod karavany funguje jako v Native. Mistr dílny řekne, jaké suroviny potřebuje. V turnaji bojují jen přihlášení hráči a jejich druzi. Oprava: rozhovor s postavou pod postelí o patro výš už nepřesune hráče do postele. Hráči i server musí aktualizovat společně.
