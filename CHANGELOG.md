@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.77 (2026-12-08)
+
+- Plenění vesnice zase funguje (chyba z 0.76). Opravený pád hry při přepnutí na celou obrazovku nebo zpět. Společníci si pamatují každého hráče zvlášť (odmítnutí jedním hráčem už nezavře společníka všem). V aréně a na turnaji platí volba zranění hráče jako v Native. Hráči i server musí aktualizovat společně.
+- *EN:* Village raids work again (a bug of 0.76). Fixed a crash when switching to full screen or back. Companions remember each player separately (one player turning a companion down no longer closes him to everyone). In the arena and tournaments the player's damage option applies as in Native. Players and the server must update together.
+
 ## 0.76 (2026-12-08)
 
 - Opravený pád hry hned po připojení k serveru (družina se dopočítala mimo mapu, chyba z 0.75). Společnice a společníci odcházejí z družiny správně i pro ostatní hráče. Vanilla opravy: deník úkolu Připoj se k vojsku píše, kam maršál táhne, nové tlupy lupičů patří k úkolu, lordi berou v potaz tvou čest, přijdou hlášky o změnách vztahu a cti, komentář lorda k tvé radě dostaneš jen ty a mír ukončí obléhání všem hráčům obou království. Rychlejší velké bitvy a odchod z vyhrané bitvy o 4 s dřív. Hráči i server musí aktualizovat společně.
