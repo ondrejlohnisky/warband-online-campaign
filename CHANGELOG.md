@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.78 (2026-12-09)
+
+- Hráč, který nebyl ve hře, už nepřijde o peníze: zmeškané týdny se po návratu počítají jako v Native (nájmy, dílny, žold posádek), ale nikdy do mínusu, a pronájem dílny za nepřítomnosti stojí. Rána jiného hráče jde celá, volba zranění chrání jen před AI. Lukostřelba ve společné bitvě jako v Native. Hlášky o útěku zajatce, vítězi turnaje a konci obléhání dostane každý hráč, rozhovory společníků jsou pro každého hráče zvlášť. Malé zásahy ve společné bitvě ubírají zdraví jako v Native a stažená nabídka mezi hráči se už nevrací. Server hostitele běží bez oken a launcher sám najde servery na tomto PC a v místní síti. Hráči i server musí aktualizovat společně.
+- *EN:* A player who was away no longer loses money: after a return the missed weeks count as in Native (rents, workshops, garrison wages), but never below zero, and a workshop lease stands while you are away. Another player's blow hits in full; the damage option protects you from the AI only. Archery in joint battles works as in Native. Every player gets the news of a prisoner's escape, a tournament winner and a siege's end, and companions' talks are separate for each player. Small hits in joint battles take health as in Native, and a withdrawn offer between players no longer comes back. The host's server runs without windows and the launcher finds servers on this PC and in the local network by itself. Players and the server must update together.
+
 ## 0.77 (2026-12-08)
 
 - Plenění vesnice zase funguje (chyba z 0.76). Opravený pád hry při přepnutí na celou obrazovku nebo zpět. Společníci si pamatují každého hráče zvlášť (odmítnutí jedním hráčem už nezavře společníka všem). V aréně a na turnaji platí volba zranění hráče jako v Native. Hráči i server musí aktualizovat společně.
