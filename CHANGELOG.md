@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.79 (2026-12-10)
+
+- Oprava tvorby nové postavy: tlačítko Hotovo v okně postavy zůstávalo šedé i po rozdání všech bodů, takže se nový hráč nedostal do hry. Stačí aktualizovat hru, server aktualizaci nepotřebuje.
+- *EN:* Fixed creating a new character: the Done button in the character window stayed grey even with all points spent, so a new player could not get into the game. Only the game needs the update, the server does not.
+
 ## 0.78 (2026-12-09)
 
 - Hráč, který nebyl ve hře, už nepřijde o peníze: zmeškané týdny se po návratu počítají jako v Native (nájmy, dílny, žold posádek), ale nikdy do mínusu, a pronájem dílny za nepřítomnosti stojí. Rána jiného hráče jde celá, volba zranění chrání jen před AI. Lukostřelba ve společné bitvě jako v Native. Hlášky o útěku zajatce, vítězi turnaje a konci obléhání dostane každý hráč, rozhovory společníků jsou pro každého hráče zvlášť. Malé zásahy ve společné bitvě ubírají zdraví jako v Native a stažená nabídka mezi hráči se už nevrací. Server hostitele běží bez oken a launcher sám najde servery na tomto PC a v místní síti. Hráči i server musí aktualizovat společně.
