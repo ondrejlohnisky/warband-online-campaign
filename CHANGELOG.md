@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.81 (2026-12-11)
+
+- Král-hráč a jeho vazalové mají tituly jako lordi Native, král si volí styl titulů podobně jako barvu (barva i styl nejvýš jednou za 30 dní, první volba zdarma). Správce přejmenuje království hráče příkazem /kingdomname. Hráči dostávají hlášky o získaných a ztracených penězích jako v Native, přejmenování království v táboře funguje a okno postavy v bitvě ukazuje správné zdraví. Doporučujeme aktualizovat hru i server.
+- *EN:* A player king and his vassals carry titles like Native's lords, and the king picks the title style much like the colour (colour and style each at most once in 30 days, the first choice is free). An admin renames a player's kingdom with /kingdomname. Players get Native's messages about gold gained and lost, renaming the kingdom in the camp works and the character window in a battle shows the right health. Updating both the game and the server is recommended.
+
 ## 0.80 (2026-12-11)
 
 - Hudba bitev podle kultury, noční bitvy podle hodiny světa a terén bitvy podle mapy jako v Native. Příchod kamaráda v menu setkání, brána hradu nabízí i hráče uvnitř, turnaj nezkrátí cizí návštěva, úkol míru nevnucuje mír království hráče. Výchozí města podle skutečného pána, zaniklé království v seznamu frakcí. Opravy úkolu armády od sebe sama, vztahu s „Hráčem“ po porážce a ztrát a útěku v bitvách. Hráči i server se musí aktualizovat spolu.
