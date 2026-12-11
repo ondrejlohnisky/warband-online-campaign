@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.83 (2026-12-11)
+
+- Mír propouští zajatce obou stran i u království hráčů (vazalové ze společníků, zajatci v hradech i v družinách hráčů), propuštěný vazal si znovu sestaví družinu. Oznámení o přesunu dvora jmenuje nové sídlo. Uprchlíci u okraje bojiště odcházejí dřív i v bitvách jednoho hráče (počítají se jako uprchlí jako v Native). Třináct oprav chyb původní hry: morálka po bitvě počítá padlé, kořist z plenění podle prosperity vesnice, dámy utíkají s nápadníkem, +15 práva vládnout po svatbě, správné vztahy po svatbě, slíbené léno u správného lorda, hrad nazvaný hradem, pěvec jen hostiny živých království a překlepy. Aktualizujte hru i server.
+- *EN:* Peace frees both sides' prisoners for players' kingdoms too (companion vassals, prisoners in castles and in players' parties); a freed vassal raises his party again. The court notice names the new seat. Runners at the field's edge leave sooner in a single player's battles as well (counted as routed, as in Native). Thirteen fixes of the original game's bugs: morale after a battle counts the dead, raid loot by the village's prosperity, ladies elope with a suitor, +15 right to rule after a wedding, the right relations after a wedding, a promised fief shown at the right lord, a castle called a castle, the minstrel lists feasts of living kingdoms only, and typos. Update both the game and the server.
+
 ## 0.82 (2026-12-11)
 
 - Nové menu Tábor → Království: barva, tituly a přejmenování království na jednom místě. Král si volí svůj titul (Král, Car, Chán, Sultán, Kníže, Velkokníže, Velkovévoda, Vévoda, Jarl, Emír, Císař) i titul hráčů-vazalů z 19 historických titulů (Vévoda, Markrabě, Purkrabí, Baron, Rytíř, Vladyka, Kníže, Bej, Paša a další). Barvu, tituly i jméno lze měnit jednou za 30 skutečných dní, první změna je zdarma. Pojmenování království už nepřepíše zvolenou barvu. Aktualizujte hru i server.
