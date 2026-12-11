@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.82 (2026-12-11)
+
+- Nové menu Tábor → Království: barva, tituly a přejmenování království na jednom místě. Král si volí svůj titul (Král, Car, Chán, Sultán, Kníže, Velkokníže, Velkovévoda, Vévoda, Jarl, Emír, Císař) i titul hráčů-vazalů z 19 historických titulů (Vévoda, Markrabě, Purkrabí, Baron, Rytíř, Vladyka, Kníže, Bej, Paša a další). Barvu, tituly i jméno lze měnit jednou za 30 skutečných dní, první změna je zdarma. Pojmenování království už nepřepíše zvolenou barvu. Aktualizujte hru i server.
+- *EN:* New camp menu Kingdom: colour, titles and renaming of the kingdom in one place. The king picks his own title (King, Tsar, Khan, Sultan, Prince, Grand Prince, Grand Duke, Duke, Jarl, Emir, Emperor) and the title of his sworn players from 19 historical titles (Duke, Margrave, Burgrave, Baron, Sir, Vladyka, Prince, Bey, Pasha and more). Colour, titles and name change once in 30 real days, the first change is free. Naming the kingdom no longer overwrites the chosen colour. Update both the game and the server.
+
 ## 0.81 (2026-12-11)
 
 - Král-hráč a jeho vazalové mají tituly jako lordi Native, král si volí styl titulů podobně jako barvu (barva i styl nejvýš jednou za 30 dní, první volba zdarma). Správce přejmenuje království hráče příkazem /kingdomname. Hráči dostávají hlášky o získaných a ztracených penězích jako v Native, přejmenování království v táboře funguje a okno postavy v bitvě ukazuje správné zdraví. Doporučujeme aktualizovat hru i server.
