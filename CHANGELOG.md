@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.80 (2026-12-11)
+
+- Hudba bitev podle kultury, noční bitvy podle hodiny světa a terén bitvy podle mapy jako v Native. Příchod kamaráda v menu setkání, brána hradu nabízí i hráče uvnitř, turnaj nezkrátí cizí návštěva, úkol míru nevnucuje mír království hráče. Výchozí města podle skutečného pána, zaniklé království v seznamu frakcí. Opravy úkolu armády od sebe sama, vztahu s „Hráčem“ po porážce a ztrát a útěku v bitvách. Hráči i server se musí aktualizovat spolu.
+- *EN:* Battle music by culture, night battles by the world's hour and battle terrain from the map as in Native. A friend's arrival in the encounter menu, a castle gate offers the players inside too, another player's visit does not cut a tournament short, a peace quest no longer forces peace on a player's kingdom. Start towns by their real lord, a fallen kingdom stays in the Factions list. Fixes of the army quest from yourself, the relation with 'Player' after a defeat, and battle losses and retreats. Players and the server must update together.
+
 ## 0.79 (2026-12-10)
 
 - Oprava tvorby nové postavy: tlačítko Hotovo v okně postavy zůstávalo šedé i po rozdání všech bodů, takže se nový hráč nedostal do hry. Stačí aktualizovat hru, server aktualizaci nepotřebuje.
