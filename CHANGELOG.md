@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.84 (2026-12-13)
+
+- Po společné bitvě okno se ztrátami jako v původní hře (naše, spojenců, nepřítele; morálka podle ztrát). Posily ve vlnách jako v původní hře, obránci hradu na hradbách a jejich výpad, velikost bitvy nejvýš 200, admin příkaz /battlesize, pojistka pomalé bitevní instance, hráči-vazalové v seznamech krále (léna, maršál, ministr).
+- *EN:* After a joint battle the casualties window of the original game (ours, the allies', the enemy's; morale by the losses). Reinforcements in waves as in the original game, castle defenders on the walls and their sally, battle size at most 200, admin command /battlesize, a guard for a slow battle instance, player vassals in the king's lists (fiefs, marshal, minister).
+
 ## 0.83 (2026-12-11)
 
 - Mír propouští zajatce obou stran i u království hráčů (vazalové ze společníků, zajatci v hradech i v družinách hráčů), propuštěný vazal si znovu sestaví družinu. Oznámení o přesunu dvora jmenuje nové sídlo. Uprchlíci u okraje bojiště odcházejí dřív i v bitvách jednoho hráče (počítají se jako uprchlí jako v Native). Třináct oprav chyb původní hry: morálka po bitvě počítá padlé, kořist z plenění podle prosperity vesnice, dámy utíkají s nápadníkem, +15 práva vládnout po svatbě, správné vztahy po svatbě, slíbené léno u správného lorda, hrad nazvaný hradem, pěvec jen hostiny živých království a překlepy. Aktualizujte hru i server.
