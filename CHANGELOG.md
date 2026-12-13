@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.85 (2026-12-13)
+
+- Rozhovor dvou hráčů ve scéně se otevře oběma a ukazuje druhou postavu; F promluví na hráče, na kterého míříš, místo sednutí; kryt štítem, zbraní i rukama vidí ostatní; svatba dvou hráčů dává právo vládnout jako v původní hře; oprava textu otázky o léně.
+- *EN:* Two players' talk in a scene opens for both and shows the other character; F talks to the player you aim at instead of sitting; blocks with a shield, weapon or hands are visible to others; a wedding of two players gives right to rule as in the original game; fief question text fixed.
+
 ## 0.84 (2026-12-13)
 
 - Po společné bitvě okno se ztrátami jako v původní hře (naše, spojenců, nepřítele; morálka podle ztrát). Posily ve vlnách jako v původní hře, obránci hradu na hradbách a jejich výpad, velikost bitvy nejvýš 200, admin příkaz /battlesize, pojistka pomalé bitevní instance, hráči-vazalové v seznamech krále (léna, maršál, ministr).
