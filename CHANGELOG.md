@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.87 (2026-12-13)
+
+- Ve scénách postava pustí blok hned po hráči; ostatní vidí i parírování a blok zvednutý hned po ráně.
+- *EN:* In scenes a character drops its block right after the player; others also see parries and a block raised right after a blow.
+
 ## 0.86 (2026-12-13)
 
 - Postava druhého hráče ve scéně stojí přesně tam, kde hráč; F na ni funguje jako na ostatní postavy.
