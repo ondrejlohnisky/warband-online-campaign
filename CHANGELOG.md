@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.86 (2026-12-13)
+
+- Postava druhého hráče ve scéně stojí přesně tam, kde hráč; F na ni funguje jako na ostatní postavy.
+- *EN:* The other player's character in a scene stands exactly where the player is; F works on it like on other characters.
+
 ## 0.85 (2026-12-13)
 
 - Rozhovor dvou hráčů ve scéně se otevře oběma a ukazuje druhou postavu; F promluví na hráče, na kterého míříš, místo sednutí; kryt štítem, zbraní i rukama vidí ostatní; svatba dvou hráčů dává právo vládnout jako v původní hře; oprava textu otázky o léně.
