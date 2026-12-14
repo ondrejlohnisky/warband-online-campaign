@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.88 (2026-12-14)
+
+- Opravy chyb původní hry: zajatá dáma ve městě jiné frakce řekne, že ji pán pouští domů; léno vrácené králi už na mapě nenese prapor bývalého pána.
+- *EN:* Fixes of the original game's bugs: a captive lady in another faction's town says its lord lets her go home; a fief given back to the king no longer shows its former lord's banner.
+
 ## 0.87 (2026-12-13)
 
 - Ve scénách postava pustí blok hned po hráči; ostatní vidí i parírování a blok zvednutý hned po ráně.
