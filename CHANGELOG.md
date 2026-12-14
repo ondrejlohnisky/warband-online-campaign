@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.89 (2026-12-14)
+
+- Postava druhého hráče ve scéně se nedosune skrz zeď ani strop; sedící postava se necuká; rozhovor ve scéně se při souběhu pozdravů nezasekne.
+- *EN:* The other player's character in a scene no longer slides through walls or ceilings; a seated character no longer twitches; scene talk no longer gets stuck when greetings cross.
+
 ## 0.88 (2026-12-14)
 
 - Opravy chyb původní hry: zajatá dáma ve městě jiné frakce řekne, že ji pán pouští domů; léno vrácené králi už na mapě nenese prapor bývalého pána.
