@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.91 (2026-12-15)
+
+- Po společné bitvě se morálka nepřátel změní jen jednou; najímání ve vesnici se při pádu hry uloží celé, nebo vůbec.
+- *EN:* After a joint battle the enemy's morale changes only once; recruiting in a village is saved whole or not at all if a game ends.
+
 ## 0.90 (2026-12-15)
 
 - Obchod těsně před pádem hry se uloží celý, nebo vůbec; léno vrácené králi nebere pány vesnicím, které k němu patří; okno ztrát po vítězství bez vlastních mužů hlásí výhru.
