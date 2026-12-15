@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.90 (2026-12-15)
+
+- Obchod těsně před pádem hry se uloží celý, nebo vůbec; léno vrácené králi nebere pány vesnicím, které k němu patří; okno ztrát po vítězství bez vlastních mužů hlásí výhru.
+- *EN:* A trade just before a game ends is saved whole or not at all; a fief given back to the king no longer takes the lords of its villages; the casualties window after a victory without your own men reports the victory.
+
 ## 0.89 (2026-12-14)
 
 - Postava druhého hráče ve scéně se nedosune skrz zeď ani strop; sedící postava se necuká; rozhovor ve scéně se při souběhu pozdravů nezasekne.
