@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.93 (2026-12-16)
+
+- Úvodní úkol obchodníka jde dokončit i ve společné hře: po bitvě s bandou promluví vůdce banditů a ukáže skrýš. Když bandu majitele úkolu porazí jiný hráč, za branami se objeví nová.
+- *EN:* The merchant's opening quest can be finished in a joint game too: after the battle with the band its leader talks and reveals the hideout. When another player beats the quest owner's band, a new one appears outside the gates.
+
 ## 0.92 (2026-12-16)
 
 - Po souboji dvou hráčů rozhoduje o osudu poraženého server, obě strany vidí stejný výsledek; obránci hradu zase dělají zoufalý výpad jako v původní hře.
