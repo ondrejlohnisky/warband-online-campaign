@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.95 (2026-12-16)
+
+- Společná bitva osvobodí zajatce poražené družiny jako v Native: osvobozený lord promluví s vítězem, zajatý společník se vrátí ke svému hráči a osvobození vojáci se nabídnou k přidání, rozdělení mezi vítěze. Opravený pád hry, když přišla věta rozhovoru během načítání.
+- *EN:* A joint battle frees the beaten party's prisoners as in Native: a freed lord talks to a winner, a captured companion returns to his player, and freed soldiers offer to join, split between the winners. Fixed a crash when a talk line arrived while the game was loading.
+
 ## 0.94 (2026-12-16)
 
 - Úkoly jednoho hráče už nepokazí jiný: úkryt únosců, výkupné za unesenou dívku a stádo dobytka obslouží jen jejich majitel a úkryt se mu znovu objeví, když ho vybije někdo jiný. Dívku osvobozenou ve společné bitvě dostane majitel úkolu a zajatého lorda hráč, jehož úkol ho žádá.
