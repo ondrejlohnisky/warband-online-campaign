@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.92 (2026-12-16)
+
+- Po souboji dvou hráčů rozhoduje o osudu poraženého server, obě strany vidí stejný výsledek; obránci hradu zase dělají zoufalý výpad jako v původní hře.
+- *EN:* After a duel of two players the server decides the loser's fate and both sides see the same outcome; castle defenders make their desperate sally as in the original game again.
+
 ## 0.91 (2026-12-15)
 
 - Po společné bitvě se morálka nepřátel změní jen jednou; najímání ve vesnici se při pádu hry uloží celé, nebo vůbec.
