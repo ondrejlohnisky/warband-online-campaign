@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.96 (2026-12-17)
+
+- Turnaje jako v Native pro každého hráče: kurzy sázek, vítěz kola i odchod z turnaje. Opuštěný snoubenec přijde o zasnoubení jako v Native a dostane zpět věno. Vazalové krále-hráče se nenechají přemluvit snadněji než u krále AI. Opravené setkání s hráčem, který se zrovna připojoval.
+- *EN:* Tournaments as in Native for every player: betting odds, a round's winner and leaving a tournament. A jilted suitor loses the betrothal as in Native and gets the dower back. A player king's vassals are no easier to win over than an AI king's. Fixed a meeting with a player who was still joining.
+
 ## 0.95 (2026-12-16)
 
 - Společná bitva osvobodí zajatce poražené družiny jako v Native: osvobozený lord promluví s vítězem, zajatý společník se vrátí ke svému hráči a osvobození vojáci se nabídnou k přidání, rozdělení mezi vítěze. Opravený pád hry, když přišla věta rozhovoru během načítání.
