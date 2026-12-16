@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.94 (2026-12-16)
+
+- Úkoly jednoho hráče už nepokazí jiný: úkryt únosců, výkupné za unesenou dívku a stádo dobytka obslouží jen jejich majitel a úkryt se mu znovu objeví, když ho vybije někdo jiný. Dívku osvobozenou ve společné bitvě dostane majitel úkolu a zajatého lorda hráč, jehož úkol ho žádá.
+- *EN:* Quests of one player can no longer be spoiled by another: the kidnappers' hideout, the kidnapped girl's ransom and the cattle herd answer only their owner, and the hideout comes back when someone else clears it. A girl freed in a joint battle goes to the quest's owner, a captured lord to the player whose quest asks for him.
+
 ## 0.93 (2026-12-16)
 
 - Úvodní úkol obchodníka jde dokončit i ve společné hře: po bitvě s bandou promluví vůdce banditů a ukáže skrýš. Když bandu majitele úkolu porazí jiný hráč, za branami se objeví nová.
