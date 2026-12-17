@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99 (2026-12-17)
+
+- Ověřené společné bitvy, ve kterých padnou všichni hráči (obléhání, polní bitva i souboj hráčů), a zajetí lorda po skutečné bitvě. Útěk ze žaláře končí jedním menu.
+- *EN:* Verified joint battles in which every player falls (siege, field battle and a duel of players) and a lord's capture after a real battle. An escape from prison ends with one menu.
+
 ## 0.98 (2026-12-17)
 
 - Království si všímají družiny jiného hráče u svých měst a hradů: nepřátelský hráč nebo jeho obléhání spustí obranu a poplach, spojenecký hráč se přidá k výpadu. Obléhání hráčem váží AI frakcí jako obléhání hráče v Native.
