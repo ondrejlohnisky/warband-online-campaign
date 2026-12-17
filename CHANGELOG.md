@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.98 (2026-12-17)
+
+- Království si všímají družiny jiného hráče u svých měst a hradů: nepřátelský hráč nebo jeho obléhání spustí obranu a poplach, spojenecký hráč se přidá k výpadu. Obléhání hráčem váží AI frakcí jako obléhání hráče v Native.
+- *EN:* Kingdoms notice another player's party near their towns and castles: an enemy player or their siege triggers defence and alarms, an allied player joins sorties. The faction AI weighs a player's siege like the Native player's siege.
+
 ## 0.97 (2026-12-17)
 
 - Hostina, kterou pořádá král-hráč, a texty jeho držav uvádějí jeho království. Každý hráč má u lorda vlastní pokus ho přemluvit.
