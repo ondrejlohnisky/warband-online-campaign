@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.97 (2026-12-17)
+
+- Hostina, kterou pořádá král-hráč, a texty jeho držav uvádějí jeho království. Každý hráč má u lorda vlastní pokus ho přemluvit.
+- *EN:* A feast held by a player king and the texts of his fiefs name his kingdom. Each player gets his own attempt to persuade a lord.
+
 ## 0.96 (2026-12-17)
 
 - Turnaje jako v Native pro každého hráče: kurzy sázek, vítěz kola i odchod z turnaje. Opuštěný snoubenec přijde o zasnoubení jako v Native a dostane zpět věno. Vazalové krále-hráče se nenechají přemluvit snadněji než u krále AI. Opravené setkání s hráčem, který se zrovna připojoval.
