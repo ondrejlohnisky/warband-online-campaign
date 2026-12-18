@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.1 (2026-12-18)
+
+- Server po 25 dnech běhu znovu posílá hráčům jejich změny (manželka krále-hráče teď po svatbě složí hold). Ústup z obléhání jako v Native, když padnou všichni útočníci. Úkoly lordů splnitelné daleko od lorda (uprchlí nevolníci, špeh, souboje, výběr daní, výcvik rolníků). Ověřeno se dvěma hráči: lidé v hospodě, knihy, rvačka ve městě, zajatá dáma u jiného hráče, hostina na hradě a svatba vedle třetího hráče. Příkazy chatu berou jméno hráče v uvozovkách.
+- *EN:* After 25 days of uptime the server sends players their changes again (a player king's consort now pays homage after the wedding). Siege retreat as in Native when every attacker falls. Lords' quests completable away from the lord (runaway serfs, spy, duels, tax collection, training peasants). Verified with two players: tavern people, books, a town brawl, a captive lady held by another player, a castle feast and a wedding beside a third player. Chat commands take a quoted player name.
+
 ## 0.99 (2026-12-17)
 
 - Ověřené společné bitvy, ve kterých padnou všichni hráči (obléhání, polní bitva i souboj hráčů), a zajetí lorda po skutečné bitvě. Útěk ze žaláře končí jedním menu.
