@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.2 (2026-12-19)
+
+- Obléhání s hráči na obou stranách: maršál převezme velení, útok vede jen velitel, obránce má menu jako v Native, vyjednávání (odejít v míru, vzdát se, výjimečně přísaha) a boj v ulicích a tvrzi. Ověřené se dvěma hráči: rozhovory a služba u lordů (žoldnéřská smlouva, pozvání krále, přemlouvání, mír, koupě zajatců), úkoly lordů, cechmistrů a starších, tržiště, brána hradu, žalář, pěvec, cvičiště, turnaje, karavany a hlášení. Opravy: ztracené změny vztahů a slibů, postup u trenéra, sláva a časovače událostí po přihlášení. Nové servery začínají světem ze dne 0 jako Native.
+- *EN:* Sieges with players on both sides: the marshal takes command, only the leader leads the assault, the defender gets Native's menu, the parley (leave in peace, surrender, rarely fealty) and fighting in the streets and the keep. Verified with two players: lords' talks and service (mercenary contract, the king's invitation, persuasion, peace, buying prisoners), quests of lords, guild masters and elders, the market, the castle gate, the prison, the minstrel, the training ground, tournaments, caravans and reports. Fixes: lost relation and promise changes, the trainer's progress, renown and event timers after joining. New servers start from a day-0 world as in Native.
+
 ## 0.99.1 (2026-12-18)
 
 - Server po 25 dnech běhu znovu posílá hráčům jejich změny (manželka krále-hráče teď po svatbě složí hold). Ústup z obléhání jako v Native, když padnou všichni útočníci. Úkoly lordů splnitelné daleko od lorda (uprchlí nevolníci, špeh, souboje, výběr daní, výcvik rolníků). Ověřeno se dvěma hráči: lidé v hospodě, knihy, rvačka ve městě, zajatá dáma u jiného hráče, hostina na hradě a svatba vedle třetího hráče. Příkazy chatu berou jméno hráče v uvozovkách.
