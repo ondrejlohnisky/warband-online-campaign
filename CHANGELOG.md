@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.3 (2026-12-20)
+
+- Spojenečtí lordi v bitvě používají taktiku jako v Native a hráči, který je jejich maršálem, poslouchají rozkazy (i sesednout). Společník se už nepřidá do plné družiny a ztracení společníci se vrátí do hospody. Volby v menu a rozhovorech jdou vybrat klávesami 1–9. Méně klikání: „Sebrat vše“ bere od nejcennějšího, po bitvě „Vzít zachráněné“ a „Vzít zajatce“, v družině „Povýšit vše“, Ctrl+klik přesune celou skupinu. Hosté v hospodě sedí čelem ke stolu. Opravy: po společné bitvě hra hned nenarazí do poražené družiny, vazalové, kteří tě následují, už nehlásí chyby.
+- *EN:* Allied lords in battle use Native's tactics and obey a player who is their marshal (dismounting too). A companion no longer joins a full party and lost companions return to a tavern. Keys 1-9 pick options in menus and conversations. Fewer clicks: "Take all" takes the most valuable first, "Take rescued" and "Take prisoners" after a battle, "Upgrade all" in the party window, Ctrl+click moves a whole stack. Tavern guests sit facing the table. Fixes: after a joint battle the game no longer runs into the beaten party at once, vassals following you no longer report errors.
+
 ## 0.99.2 (2026-12-19)
 
 - Obléhání s hráči na obou stranách: maršál převezme velení, útok vede jen velitel, obránce má menu jako v Native, vyjednávání (odejít v míru, vzdát se, výjimečně přísaha) a boj v ulicích a tvrzi. Ověřené se dvěma hráči: rozhovory a služba u lordů (žoldnéřská smlouva, pozvání krále, přemlouvání, mír, koupě zajatců), úkoly lordů, cechmistrů a starších, tržiště, brána hradu, žalář, pěvec, cvičiště, turnaje, karavany a hlášení. Opravy: ztracené změny vztahů a slibů, postup u trenéra, sláva a časovače událostí po přihlášení. Nové servery začínají světem ze dne 0 jako Native.
