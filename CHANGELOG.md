@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.4 (2026-12-21)
+
+- Po dobytí centra ve společném obléhání vede „Pokračovat“ na mapu (dřív se menu točilo dokola). Mír a válka, které uzavře hráč-král, platí i pro jeho vazaly-hráče. V obléhání muži poslouchají rozkazy z kláves (F1, F3, 1–9) a obránce velí posádce hradu. Pomoc straně proti družině, se kterou jsi v míru, je útok jako v Native (s varováním předem). Poutník v hospodě řekne, kde jsou bývalí společníci. Hra přežije nepovedený návrat do celé obrazovky po Alt+Tab.
+- *EN:* After taking a center in a joint siege "Continue" leads to the map (the menu used to loop). Peace and war made by a player king hold for his player vassals too. In a siege the men obey the order keys (F1, F3, 1-9) and the defender commands the castle's garrison. Helping a side against a party you are at peace with is an attack as in Native (with a warning first). The traveller in a tavern tells where former companions are. The game survives a failed return to full screen after Alt+Tab.
+
 ## 0.99.3 (2026-12-20)
 
 - Spojenečtí lordi v bitvě používají taktiku jako v Native a hráči, který je jejich maršálem, poslouchají rozkazy (i sesednout). Společník se už nepřidá do plné družiny a ztracení společníci se vrátí do hospody. Volby v menu a rozhovorech jdou vybrat klávesami 1–9. Méně klikání: „Sebrat vše“ bere od nejcennějšího, po bitvě „Vzít zachráněné“ a „Vzít zajatce“, v družině „Povýšit vše“, Ctrl+klik přesune celou skupinu. Hosté v hospodě sedí čelem ke stolu. Opravy: po společné bitvě hra hned nenarazí do poražené družiny, vazalové, kteří tě následují, už nehlásí chyby.
