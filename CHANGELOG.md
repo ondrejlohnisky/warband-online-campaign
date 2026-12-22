@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.5 (2026-12-22)
+
+- V souboji, aréně, turnaji, bitvě i obléhání má každý hráč svou vlastní tvář a postavu (dřív vypadali oba stejně). Štíty a zbroje s erbem ukazují erb svého pána. Dobude-li vazal hráče-krále hrad nebo město, žádá o ně svého krále a ten rozhodne jako v Native. Obránci při obléhání drží hradby a dolů vyrazí, až když je čas na výpad; lučištníci se vracejí na svá místa. Opravený pád hry po některých rozhovorech na mapě (společník, ministr), když hráč od spuštění ještě nebyl v žádné scéně.
+- *EN:* In duels, the arena, tournaments, battles and sieges every player has their own face and body (both used to look the same). Shields and heraldic armour show the arms of their lord. When a player king's vassal takes a castle or a town, they ask their king for it and the king decides as in Native. The defenders of a siege hold the walls and come down only when it is time to sally; archers go back to their places. Fixed a crash after some conversations on the map (a companion, the minister) when the player had not been in any scene since the start.
+
 ## 0.99.4 (2026-12-21)
 
 - Po dobytí centra ve společném obléhání vede „Pokračovat“ na mapu (dřív se menu točilo dokola). Mír a válka, které uzavře hráč-král, platí i pro jeho vazaly-hráče. V obléhání muži poslouchají rozkazy z kláves (F1, F3, 1–9) a obránce velí posádce hradu. Pomoc straně proti družině, se kterou jsi v míru, je útok jako v Native (s varováním předem). Poutník v hospodě řekne, kde jsou bývalí společníci. Hra přežije nepovedený návrat do celé obrazovky po Alt+Tab.
