@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.6 (2026-12-23)
+
+- Kdo je na konci společné bitvy bez spojení nebo zavře hru, o výsledek nepřijde: kořist, zajatce, slávu i prohru dostane po návratu. Zajetí pokračuje i po novém spuštění hry. Obránci při obléhání poslouchají rozkazy tak, jak mají: rozkaz hýbe jen svou skupinou a poslouchá i posádka, která stála na hradbách před tebou. Mezi hráči jde obnovit starou přísahu a uzavřít mír s hráčem bez království, druhý hráč vždy rozhodne. Založené království nese jméno, které jsi napsal. Návrat ze scény a z dlouhého rozhovoru už nezasekne hru. Hostitel vidí v /combatlog, kdo odešel ze hry uprostřed boje. Server i všichni hráči potřebují tuhle verzi.
+- *EN:* Whoever is offline at the end of a joint battle, or closes the game, no longer misses the result: loot, prisoners, renown and a defeat come when they are back. A captivity goes on after the game is started again. The defenders of a siege follow orders as they should: an order moves only its own group, and the garrison that stood on the walls before you obeys too. Players can restore an old oath and make peace with a player without a kingdom; the other player always decides. A new kingdom has the name you typed. Coming back from a scene or a long talk no longer freezes the game. The host sees in /combatlog who left the game in the middle of a fight. The server and all players need this version.
+
 ## 0.99.5 (2026-12-22)
 
 - V souboji, aréně, turnaji, bitvě i obléhání má každý hráč svou vlastní tvář a postavu (dřív vypadali oba stejně). Štíty a zbroje s erbem ukazují erb svého pána. Dobude-li vazal hráče-krále hrad nebo město, žádá o ně svého krále a ten rozhodne jako v Native. Obránci při obléhání drží hradby a dolů vyrazí, až když je čas na výpad; lučištníci se vracejí na svá místa. Opravený pád hry po některých rozhovorech na mapě (společník, ministr), když hráč od spuštění ještě nebyl v žádné scéně.
