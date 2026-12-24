@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.7 (2026-12-24)
+
+- Co ti svět poslal, když ti zrovna spadlo spojení nebo skončila hra (platby, zprávy, odpovědi, otázky), se už neztratí a nepřijde dvakrát. Žádost vazala o právě dobytý hrad už sama nepropadne. Poražená družina zmizí z mapy, i když se server restartuje, zatímco si vítězové rozdělují kořist. Kdo se připojí, má hned své jméno, i když máš otevřené menu. Server po vlastní aktualizaci pokračuje od nejnovější zálohy, i když jsi ho spustil s výběrem uloženého světa. Launcher už neodmítá aktualizaci kvůli jinému serveru na stejném PC. Opravené české texty o příměří a válkách. Server i všichni hráči potřebují tuhle verzi.
+- *EN:* What the world sent you while your connection was down or your game had ended (payments, news, answers, questions) is no longer lost and never comes twice. A vassal's request for a castle just taken no longer lapses by itself. A beaten party leaves the map even when the server restarts while the winners share the loot. A player who joins has the right name at once, even while you have a menu open. After its own update the server goes on from the newest backup, even when you had started it with a chosen save. The launcher no longer refuses to update because of another server on the same PC. Czech texts about truces and wars corrected. The server and all players need this version.
+
 ## 0.99.6 (2026-12-23)
 
 - Kdo je na konci společné bitvy bez spojení nebo zavře hru, o výsledek nepřijde: kořist, zajatce, slávu i prohru dostane po návratu. Zajetí pokračuje i po novém spuštění hry. Obránci při obléhání poslouchají rozkazy tak, jak mají: rozkaz hýbe jen svou skupinou a poslouchá i posádka, která stála na hradbách před tebou. Mezi hráči jde obnovit starou přísahu a uzavřít mír s hráčem bez království, druhý hráč vždy rozhodne. Založené království nese jméno, které jsi napsal. Návrat ze scény a z dlouhého rozhovoru už nezasekne hru. Hostitel vidí v /combatlog, kdo odešel ze hry uprostřed boje. Server i všichni hráči potřebují tuhle verzi.
