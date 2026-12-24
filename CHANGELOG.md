@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.8 (2026-12-24)
+
+- Společná bitva a aréna teď působí jako bitva v původní hře. Na poli je naráz méně vojáků (výchozí velikost 63, tedy 31 na stranu, místo 150; staré výchozí nastavení se na serveru změní samo) a počítá se převaha a taktika. Ranhojičství, taktika a kořist družin všech spoluhráčů působí pro celou stranu, i když kamarád přijede až do běžící bitvy. Hlášky vlevo dole mají znění a barvy původní hry a počty v panelu rozkazů sedí. Čest, úkoly a další osobní údaje se neztratí, když hra spadne v menu, v rozhovoru nebo ve městě. Opraveno: nový hráč se někdy nedostal na server, dokud se server nerestartoval; kdo se připojil, když čas stál, nebyl vidět na mapě; výhra společného turnaje někdy nešla věnovat dámě. Server i všichni hráči potřebují tuhle verzi.
+- *EN:* Joint battles and the arena now feel like the original game's. Fewer men fight at once (the default size is 63, 31 a side, instead of 150; an old default on a server changes by itself), and the advantage of numbers and tactics counts. Surgery, tactics and looting of every player's party work for the whole side, also when a friend rides into a running battle. The messages at the bottom left have the original wording and colours, and the counts in the order panel are right. Honour, quests and other private data are not lost when the game crashes in a menu, a conversation or a town. Fixed: a new player sometimes could not join until the server restarted; a player who joined while the clock stood was not seen on the map; the win of a joint tournament sometimes could not be dedicated to a lady. The server and all players need this version.
+
 ## 0.99.7 (2026-12-24)
 
 - Co ti svět poslal, když ti zrovna spadlo spojení nebo skončila hra (platby, zprávy, odpovědi, otázky), se už neztratí a nepřijde dvakrát. Žádost vazala o právě dobytý hrad už sama nepropadne. Poražená družina zmizí z mapy, i když se server restartuje, zatímco si vítězové rozdělují kořist. Kdo se připojí, má hned své jméno, i když máš otevřené menu. Server po vlastní aktualizaci pokračuje od nejnovější zálohy, i když jsi ho spustil s výběrem uloženého světa. Launcher už neodmítá aktualizaci kvůli jinému serveru na stejném PC. Opravené české texty o příměří a válkách. Server i všichni hráči potřebují tuhle verzi.
