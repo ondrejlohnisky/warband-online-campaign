@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.10 (2026-12-25)
+
+- Kdo přijede na pomoc do běžící společné bitvy, pošle své muže hned na pole, dokud má jeho strana v prvním nasazení volno; dřív čekali v záloze. Ve společné bitvě se zase píše o zásahu sklopeným kopím a v bitvě, kterou bojuješ sám, o zlepšení zbraňové dovednosti, jako v původní hře. Společný boj v aréně, turnaj i souboj mají denní dobu a počasí ze světa, dřív tam bylo pořád svítání. Server i všichni hráči potřebují tuhle verzi.
+- *EN:* Whoever rides to help in a running joint battle now sends their men straight onto the field while their side still has room in its first deployment; before, they waited in reserve. Joint battles again report a couched lance hit, and a battle you fight alone reports a rising weapon proficiency, as in the original game. A shared arena fight, tournament or duel has the hour and weather of the world; it used to be dawn every time. The server and all players need this version.
+
 ## 0.99.9 (2026-12-25)
 
 - Ve společné bitvě si hrdinové nesou zdraví z mapy jako v původní hře: raněný přijde raněný, po pádu zůstane po bitvě zraněný a ranhojičství ho uzdravuje. Vojáci přicházejí v pořadí jako v původní hře a tvoje vlastní skupiny vojáků z okna družiny platí i ve společné bitvě. Ústup klávesou Tab, bonus za rychlost, obtížnost zásahu a zlepšení zbraňových dovedností fungují jako v původní hře a dva hráči už nezačínají bitvu jeden v druhém. Opraveno: menu na Escape v bitvě samo zmizelo; hráč, který přijel na pomoc, se během bitvy na mapě dál léčil; společník sražený ve společné bitvě se nedostal do dalších společných bitev; obléhací věž nedojela ke zdi, když někdo za její jízdy zavolal Uhněte!; hráče na slabém připojení mohla odpojit jediná ztracená zpráva; obléhání se protahovalo kvůli zaseknutým obráncům. Server i všichni hráči potřebují tuhle verzi.
