@@ -34,6 +34,14 @@ Instalátor serveru je na webu i v Releases. Server běží na Windows (i jako s
 - [Hotové skripty](scripts/) (uvítání a pravidla, daňový den, lov odměn, doprovod karavany a další; komentáře
   česky i anglicky, hráč vidí zprávy v jazyce své hry)
 
+## Poděkování: Diplomacy
+
+Dvůr a diplomacie (komoří, konstábl, kancléř, smlouvy mezi královstvími, vyslanci) vycházejí z módu **Diplomacy 4.3**, který
+vytvořili **Waihti** a **zParsifal**. Obsahuje i práci dalších autorů: hessuu (Recruiter Kit), fisheye (autoloot), rubik
+(vylepšení autolootu, autosell, prohlížení výzbroje vojáků), jrider (přehled vztahů) a Caba\`drin (tituly vazalů). Vlákno autorů:
+[About Diplomacy](https://forums.taleworlds.com/index.php?threads/about-diplomacy-4-3-for-1-153-updated-22-september-2012.116424/).
+Warband Online Campaign není oficiální součástí Diplomacy.
+
 ## Zdrojový kód
 
 Zdrojový kód hry není veřejný. Tento repozitář obsahuje vydání, seznam změn, hlášení chyb a skripty pro hostitele.
@@ -78,6 +86,14 @@ Hosts can add their own rules, events, quests and commands in Lua scripts withou
 - [Lua API reference](docs/en/lua_api.md)
 - [Ready-made scripts](scripts/) (a welcome and rules, a tax day, a bounty hunt, a caravan escort and more; comments
   in English and Czech, players see the messages in their own game language)
+
+### Credits: Diplomacy
+
+The court and the diplomacy (the chamberlain, the constable, the chancellor, treaties between kingdoms, envoys) are based on the
+mod **Diplomacy 4.3** by **Waihti** and **zParsifal**. It includes work by other authors: hessuu (Recruiter Kit), fisheye
+(autoloot), rubik (autoloot improvements, autosell, viewing troop equipment), jrider (relation presentation) and Caba\`drin
+(vassal titles). The authors' thread: [About Diplomacy](https://forums.taleworlds.com/index.php?threads/about-diplomacy-4-3-for-1-153-updated-22-september-2012.116424/).
+Warband Online Campaign is not an official part of Diplomacy.
 
 ### Source code
 
