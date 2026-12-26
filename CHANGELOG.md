@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.13 (2026-12-26)
+
+- Server v dlouho hraných světech běží plynule: dřív se dvakrát za sekundu na okamžik zasekl a s ním i čas na mapě. Opraven červený řádek „Invalid Party ID“, který se někdy ukázal u brány hradu nebo města. Aktualizujte server i hry všech hráčů; rozehraný svět pokračuje.
+- *EN:* The server runs smoothly in worlds played for a long time: until now it paused for a moment twice a second, and the time on the map with it. Fixed the red line "Invalid Party ID" that sometimes showed at the gate of a castle or town. Update the server and the games of all players; a running world continues.
+
 ## 0.99.12 (2026-12-26)
 
 - Mapa království se už netrhá v dlouho hraných světech. Když někdo zaútočí na hrad, město nebo vesnici, ve které právě jsi, hra tě upozorní a zeptá se, co uděláš; obránce, který neodpoví do 45 sekund, jde na hradby a po odraženém útoku můžeš bránit dál. Všichni hráči v sále vidí tvůj dvůr a tvůj vazal si u něj může promluvit s ministrem nebo komořím: požádat o léno, poradit válku či mír nebo přispět do pokladny. Smlouvy království teď platí i pro hráče: zaútočit přes ně jde, ale hra tě varuje a stojí to vztahy a čest. Kdo podporuje uchazeče o trůn, může spravovat posádku jeho měst. Opraveno: město, které padlo hned na začátku obléhání, prohra, která přišla až po další bitvě, a „Player 1“ místo jména hráče ve společné bitvě. Server i všichni hráči potřebují tuhle verzi; rozehraný svět pokračuje.
