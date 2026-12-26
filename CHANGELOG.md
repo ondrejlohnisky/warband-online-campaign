@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.14 (2026-12-27)
+
+- Když se dva hráči pustí do banditů ve stejné vesnici a jeden prohraje nebo odejde, vítězství druhého ji teď zachrání; dřív zůstala vypálená. Posel, karavana s dary a zvěd dojedou k cíli, i když jim mezitím popojede. Chléb pro posádku od choti už neodmítne malá změna ceny. Aktualizujte server i hry všech hráčů; rozehraný svět pokračuje.
+- *EN:* When two players take on the bandits in the same village and one loses or leaves, the other's victory now saves it; until now it stayed burnt. A messenger, a caravan with gifts and a scout reach their target even when it moves on meanwhile. A small change of the price no longer refuses the bread for a garrison from your spouse. Update the server and the games of all players; a running world continues.
+
 ## 0.99.13 (2026-12-26)
 
 - Server v dlouho hraných světech běží plynule: dřív se dvakrát za sekundu na okamžik zasekl a s ním i čas na mapě. Opraven červený řádek „Invalid Party ID“, který se někdy ukázal u brány hradu nebo města. Aktualizujte server i hry všech hráčů; rozehraný svět pokračuje.
