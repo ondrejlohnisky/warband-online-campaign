@@ -2,6 +2,11 @@
 
 Každá verze česky a anglicky. / Every version in Czech and English.
 
+## 0.99.15 (2026-12-27)
+
+- Když bojuješ o vesnici, kterou lord plení, plenění počká na konec bitvy: vyhraješ-li, vesnice je zachráněná (dřív ji svět vydrancoval uprostřed bitvy). Stejně počká AI obléhání, s jehož velitelem bojuješ. Vojáci darovaní lordovi k němu opravdu přejdou; dřív se odečetli a zmizeli. Funguje i hlídka z mužů posádky, přesun vojáků do jiného léna a vojáci pro vlastní hlídku. Aktualizujte server i hry všech hráčů; rozehraný svět pokračuje.
+- *EN:* When you fight for a village a lord is raiding, the raid waits for the end of the battle: win and the village is saved (until now the world looted it in the middle of the battle). A siege of the AI whose leader you fight waits as well. Troops you give to a lord really join him; until now they left your party and vanished. A patrol of the garrison's men, moving troops to another fief and troops for your own patrol work too. Update the server and the games of all players; a running world continues.
+
 ## 0.99.14 (2026-12-27)
 
 - Když se dva hráči pustí do banditů ve stejné vesnici a jeden prohraje nebo odejde, vítězství druhého ji teď zachrání; dřív zůstala vypálená. Posel, karavana s dary a zvěd dojedou k cíli, i když jim mezitím popojede. Chléb pro posádku od choti už neodmítne malá změna ceny. Aktualizujte server i hry všech hráčů; rozehraný svět pokračuje.
