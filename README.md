@@ -23,12 +23,15 @@ a čas plyne, když se někdo hýbe. Bitvy a obléhání hrajete společně a ke
 1. Stáhni instalátor hráče z webu nebo z [Releases](../../releases) a nainstaluj ho.
 2. Spusť launcher, vyber server ze seznamu (nebo zadej adresu kamaráda) a připoj se.
 
+Varování Windows, první kroky a co dělat, když to nejde: [Pomoc pro hráče](docs/cs/playing.md).
+
 ## Vlastní server
 
 Instalátor serveru je na webu i v Releases. Server běží na Windows (i jako služba), otevírá jen UDP porty světa a bitev
 (výchozí 7777 a 7240) a z launcheru ho jde nastavit a spustit. Hostitel může serveru přidat vlastní pravidla, události,
 úkoly a příkazy ve skriptech Lua, aniž by hráči cokoli instalovali:
 
+- [Jak hostovat svět](docs/cs/hosting.md): krok za krokem, porty a VPN, zálohy, co dělat, když se kamarád nepřipojí
 - [Jak napsat skript pro server](docs/cs/scripting.md)
 - [Reference Lua API](docs/cs/lua_api.md)
 - [Hotové skripty](scripts/) (uvítání a pravidla, daňový den, lov odměn, doprovod karavany a další; komentáře
@@ -76,12 +79,15 @@ join a friend's battle while it is running.
 1. Download the player installer from the website or from [Releases](../../releases) and install it.
 2. Start the launcher, pick a server from the list (or enter a friend's address) and connect.
 
+Warnings from Windows, the first steps and what to do when something stops you: [Help for players](docs/en/playing.md).
+
 ### Your own server
 
 The server installer is on the website and in Releases. The server runs on Windows (also as a service), opens only the
 UDP ports of the world and of the battles (7777 and 7240 by default), and the launcher can set it up and start it.
 Hosts can add their own rules, events, quests and commands in Lua scripts without the players installing anything:
 
+- [Hosting a world](docs/en/hosting.md): step by step, ports and VPN, backups, what to do when a friend cannot connect
 - [How to write a server script](docs/en/scripting.md)
 - [Lua API reference](docs/en/lua_api.md)
 - [Ready-made scripts](scripts/) (a welcome and rules, a tax day, a bounty hunt, a caravan escort and more; comments
