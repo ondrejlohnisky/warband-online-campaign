@@ -95,10 +95,12 @@ zaškrtnutí **Ukázat ve veřejném seznamu serverů**.
 
 ## Nastavení
 
-**Nastavení serveru** v launcheru má název, veřejný seznam, počet hráčů, heslo správce a obtížnost. Platí od dalšího spuštění
-serveru.
+**Nastavení serveru** v launcheru má pět záložek: Základní, Bitvy, Svět, Diplomacie a Pokročilé. U každé položky je napsané, co
+dělá a jaká je výchozí. Platí od dalšího spuštění serveru.
 
 - **Místa pro hráče:** 8, 16 nebo 32. Jiný počet je jiný svět: ten dosavadní počká na svůj počet.
+- **Vojáků v bitvě nejvýš:** 20 až 200 naráz na bojišti, výchozí 63 jako v původní hře (její strop je asi 126). Větší bitva víc
+  zatíží počítač serveru.
 - **Obtížnost** platí pro všechny ve světě, ať mají ve své hře nastaveno cokoli.
 
 Všechno ostatní je v souboru `server.cfg`, který ukáže tlačítko **Složka serveru**. Otevři ho v Poznámkovém bloku; každý řádek je v

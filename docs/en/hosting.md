@@ -97,10 +97,12 @@ in the public server list** in **Server settings**.
 
 ## Settings
 
-**Server settings** in the launcher has the name, the public list, the number of players, the admin password and the
-difficulty. They apply at the next start of the server.
+**Server settings** in the launcher has five tabs: Basics, Battles, World, Diplomacy and Advanced. Each setting says what it
+does and what its default is. They apply at the next start of the server.
 
 - **Player slots:** 8, 16 or 32. Another number is another world: the current one waits for its number.
+- **Soldiers in a battle at most:** 20 to 200 on the battlefield at a time, by default 63 as in the original game (whose most is
+  about 126). A larger battle loads the server's PC more.
 - **Difficulty** holds for everybody in the world, whatever they have in their own game.
 
 Everything else is in the file `server.cfg`, which the button **Server folder** shows. Open it in Notepad; it describes each of its
