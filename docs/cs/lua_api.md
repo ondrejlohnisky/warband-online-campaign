@@ -26,7 +26,9 @@ Stav položek v tabulkách:
 - Jedno volání do Lua smí udělat nejvýš 20 milionů instrukcí (asi 0,5 s); nekonečná smyčka skončí chybou.
 - Knihovny: `string`, `table`, `math`, `utf8`, `coroutine`, z `os` jen `time`, `clock`, `date`. Žádné soubory
   (`io`), žádné spouštění programů, žádná síť. Trvalá data jen přes `wb.store`.
-- Texty pro hráče: `wb.text(anglicky, česky)` vrátí jeden řetězec, ze kterého si každá hra vezme svůj jazyk. Smí se
+- Texty pro hráče: `wb.text(anglicky, česky)` vrátí jeden řetězec, ze kterého si každá hra vezme svůj jazyk; další jazyky
+  tabulkou `wb.text{en = "Hi", cz = "Ahoj", de = "Hallo"}`. Hodnoty za texty se doplní na místa `%s` a `%d`
+  (`wb.text("You have %d denars", "Máš %d denárů", gold)`, s tabulkou `wb.text({en = …}, gold)`). Smí se
   spojit s obyčejným textem (`wb.text("Vítej, ", "Vítej, ") .. jmeno`), ne vnořit do jiného `wb.text`.
 
 ### Co svět o hráči ví
@@ -145,7 +147,7 @@ Sloupec „Jak" říká, čím to svět dělá: **paměť** (přímo záznamy en
 | Funkce | Popis | Stav | Jak |
 |---|---|---|---|
 | `wb.log(text)` | řádek do `wbmp.log` | je | |
-| `wb.text(en, cz)` | text v jazyce hry každého hráče | je | |
+| `wb.text(en, cz [, hodnoty…])`, `wb.text({en=…, cz=…, de=…} [, hodnoty…])` | text v jazyce hry každého hráče; jazyk, který chybí, ukáže angličtinu | je | |
 | `wb.include(soubor)` | spustí `.lua` složky `scripts` (bez `..`, bez disku), vrátí, co soubor vrátil | je | |
 | `require("lib.util")` | jako `include`, jen jednou; vrátí výsledek (modul) | nové | jádro |
 | `wb.notify(text [, slot])` | oznámení `[Událost]`; všem zůstane i pro později připojené | je | síť |

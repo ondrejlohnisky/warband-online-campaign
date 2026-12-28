@@ -35,7 +35,7 @@ Instalátor přidá vedle Native vlastní modul. Tvoje hra pro jednoho hráče i
 1. Otevři z plochy **WBMP - Warband co-op**.
 2. Vyber server v seznamu, nebo do pole **Adresa serveru** napiš adresu, kterou ti poslal kamarád.
 3. Vymysli si **jméno** do hry a **PIN** aspoň o 3 znacích. PIN chrání tvou postavu na tom serveru: zapamatuj si ho, na jiném
-   počítači ho budeš potřebovat.
+   počítači ho budeš potřebovat. Na cizím serveru použij jiný PIN než u kamarádů; launcher si pamatuje pro každý server jeho.
 4. Klikni na **Připojit**. Hra se spustí a připojí sama. Poprvé si vytvoříš postavu jako ve hře pro jednoho hráče.
 
 Warband neznáš? **Výuka boje** v launcheru tě naučí bojovat a jezdit, i bez serveru.
@@ -56,7 +56,8 @@ Warband neznáš? **Výuka boje** v launcheru tě naučí bojovat a jezdit, i be
 | Warband se nenašel | Nainstaluj hru ze Steamu, launcher ji najde sám. Když ji máš a pořád ji nenašel, klikni na **Připojit** a ukaž mu mb_warband.exe. Ve verzi 1.0 místo toho napiš cestu ke složce hry do souboru `game_dir.txt` vedle launcheru. |
 | Jiná verze hry | Ve Steamu klikni pravým tlačítkem na hru → Vlastnosti. V části Bety zvol žádnou a v části Nainstalované soubory dej ověřit soubory hry. |
 | Neběží Steam | Spusť Steam, přihlas se a klikni znovu na **Připojit**. |
-| Špatný PIN | Jsi na serveru poprvé? Jméno už má někdo jiný, vyber si jiné. Je-li tvoje, zapomenutý PIN smaže hostitel. |
+| Špatný PIN | Jsi na serveru poprvé? Jméno už má někdo jiný, vyber si jiné. Je-li tvoje, zadej PIN z tohoto serveru: na jeho jiné adrese (síť doma, VPN, internet) platí stejný. Zapomenutý smaže hostitel. |
+| Server má jiný klíč než minule | Zeptej se hostitele, jestli server zakládal znovu nebo měnil počet míst. Když ano, potvrď připojení. Když o ničem neví, nepřipojuj se: někdo se za jeho server může vydávat kvůli tvému PINu. |
 | Server je plný | Vyber jiný server, nebo počkej, až někdo odejde. Když jsou obsazená všechna místa pro postavy, uvolní je jen hostitel. |
 | Server neodpovídá | Ověř si u hostitele adresu a jestli server běží. S VPN v ní musíte být připojení oba. |
 | Jiná verze WBMP | Zavři hru a otevři launcher: aktualizuje se sám. Máš-li novější verzi ty, server se aktualizuje, až na něm nikdo nebude hrát. |

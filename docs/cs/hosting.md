@@ -140,12 +140,24 @@ posledního.
 
 Všechno je ve tvých Dokumentech ve složce `Mount&Blade Warband Savegames\WBMP` (světy pro 16 a 32 hráčů ve `WBMP16` a `WBMP32`).
 **Jednou za čas si celou tu složku zkopíruj jinam**, když server neběží: je v ní svět, postavy i PINy. Zkopíruj i `server.cfg` ze
-složky serveru.
+složky serveru. Soubor `wbmp_pins.txt` z té složky nikomu nedávej: jsou v něm PINy hráčů a klíč tvého serveru, bez kterého neplatí.
+
+**Přešel jsi z verze 1.0?** Server si při prvním startu uloží vedle i původní soubor jako `wbmp_pins_1.0.txt`. Potřebuješ ho jen k
+návratu na 1.0: zastav server, smaž `wbmp_pins.txt` a kopii přejmenuj na `wbmp_pins.txt`. Kdo si nastavil PIN až potom, nastaví si ho
+znovu. **Až budeš vědět, že se vracet nebudeš, kopii smaž, a do té doby ji nikomu nedávej:** z ní jdou PINy hráčů uhodnout mnohem snáz
+než z nového souboru.
+
+**Launcher hráčů pozná, že je server jiný než minule,** a zeptá se jich, jestli mu mají dát PIN. Stane se to, když smažeš složku se
+světem nebo změníš počet míst (8, 16, 32). Řekni jim to předem. Přesun celé složky na jiné PC, nová adresa ani „Nový svět“ to nezpůsobí.
 
 - **Návrat ke tvé kopii:** zastav server, dej zkopírovanou složku místo té současné a server spusť.
 - **Přesun světa na jiné PC:** nainstaluj tam server a obě kopie dej na stejná místa.
 - **Návrat jen o kousek:** zastav server, v jeho složce otevři příkazový řádek a napiš `wbmp-server.exe --battle --arena --load 11`. Příkaz konzole
   `backups` ukáže, které z míst 10, 11 a 12 je jak staré.
+- **Když svět po startu pořád padá:** třikrát za sebou se server pokusí o nejnovější uložení, pak se sám vrátí k o kousek staršímu.
+  Napíše to do konzole i všem hráčům při připojení, i kolik herních hodin se ztratilo. Nic nemaže: uložení, ze kterého svět padal,
+  je ve složce `suspect_<datum_čas>` vedle ostatních a uvnitř je návod, jak ho zkusit znovu. Kdo to nechce, dá do `server.cfg` řádek
+  `backup_fallback = 0`.
 - **Začít znovu:** před spuštěním zaškrtni **Nový svět**. Stará uložení se postupně přepíšou, proto si složku nejdřív zkopíruj. Novou
   kampaň začne i příkaz konzole `wipe ano`, ale hráčům při něm zůstanou postavy.
 

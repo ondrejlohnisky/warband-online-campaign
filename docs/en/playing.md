@@ -35,7 +35,8 @@ The installer adds its own module next to the game's Native. Your single-player 
 1. Open **WBMP - Warband co-op** from the desktop.
 2. Pick a server in the list, or type the address your friend sent you into **Server address**.
 3. Make up a **name** for the game and a **PIN** of at least 3 characters. The PIN guards your character on that server: remember it,
-   you will need it on another PC.
+   you will need it on another PC. On a stranger's server use another PIN than with your friends; the launcher remembers one for
+   each server.
 4. Click **Connect**. The game starts and joins by itself. The first time you make your character as in single player.
 
 New to Warband? **Combat tutorial** in the launcher teaches you to fight and ride, without a server.
@@ -56,7 +57,8 @@ New to Warband? **Combat tutorial** in the launcher teaches you to fight and rid
 | Warband was not found | Install the game from Steam; the launcher finds it by itself. If it is installed and still not found, click **Connect** and show it mb_warband.exe. In version 1.0 write the path of the game's folder into the file `game_dir.txt` next to the launcher instead. |
 | Another version of the game | In Steam right-click the game → Properties. Under Betas choose none, under Installed Files click Verify integrity of game files. |
 | Steam is not running | Start Steam, sign in and click **Connect** again. |
-| Wrong PIN | First time on this server? Somebody else has that name: pick another one. If it is your name, the host can clear a forgotten PIN. |
+| Wrong PIN | First time on this server? Somebody else has that name: pick another one. If it is your name, enter your PIN of this server: it is the same at every address of the server (home network, VPN, internet). The host can clear a forgotten one. |
+| The server shows another key than last time | Ask the host whether they set the server up again or changed the number of slots. If so, confirm the join. If they know of nothing, do not join: somebody may be posing as their server to get your PIN. |
 | The server is full | Pick another server, or wait until somebody leaves. When every character slot is taken, only the host can free one. |
 | The server does not answer | Check the address with its host, and whether the server is running. With a VPN, both of you must be connected to it. |
 | Another version of WBMP | Close the game and open the launcher: it updates itself. If you have the newer version, the server updates once nobody plays on it. |

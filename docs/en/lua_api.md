@@ -29,7 +29,9 @@ Status marks in the tables:
 - One call into Lua may run at most 20 million instructions (about 0.5 s); an endless loop ends with an error.
 - Libraries: `string`, `table`, `math`, `utf8`, `coroutine`, and from `os` only `time`, `clock`, `date`. No files
   (`io`), no running programs, no network. Lasting data only through `wb.store`.
-- Texts for players: `wb.text(english, czech)` returns one string from which every game takes its own language. It may
+- Texts for players: `wb.text(english, czech)` returns one string from which every game takes its own language; more
+  languages in a table: `wb.text{en = "Hi", cz = "Ahoj", de = "Hallo"}`. Values after the texts fill the places `%s` and
+  `%d` (`wb.text("You have %d denars", "Máš %d denárů", gold)`, with a table `wb.text({en = ...}, gold)`). It may
   be joined with plain text (`wb.text("Welcome, ", "Vítej, ") .. name`), but not nested inside another `wb.text`.
 
 ### What the world knows about a player
@@ -152,7 +154,7 @@ messages appear as in vanilla), **core** (the Lua core in the server), **network
 | Function | Description | Status | How |
 |---|---|---|---|
 | `wb.log(text)` | a line in `wbmp.log` | yes | |
-| `wb.text(en, cz)` | a text in each player's game language | yes | |
+| `wb.text(en, cz [, values...])`, `wb.text({en=..., cz=..., de=...} [, values...])` | a text in each player's game language; a language that is missing shows English | yes | |
 | `wb.include(file)` | runs a `.lua` file of the `scripts` folder (no `..`, no drive), returns what the file returned | yes | |
 | `require("lib.util")` | like `include`, but only once; returns the result (the module) | new | core |
 | `wb.notify(text [, slot])` | an `[Event]` notice; for everybody it also stays for players who connect later | yes | network |

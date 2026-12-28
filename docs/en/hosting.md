@@ -143,12 +143,26 @@ goes on from the last one.
 
 Everything is in your Documents, in `Mount&Blade Warband Savegames\WBMP` (worlds for 16 and 32 players in `WBMP16` and `WBMP32`).
 **Once in a while copy that whole folder somewhere else** while the server is stopped: it holds the world, the characters and the
-PINs. Copy `server.cfg` from the server's folder too.
+PINs. Copy `server.cfg` from the server's folder too. Give the file `wbmp_pins.txt` of that folder to nobody: it holds the players'
+PINs and your server's key, without which they do not work.
+
+**Coming from version 1.0?** At its first start the server also keeps the original file beside it as `wbmp_pins_1.0.txt`. You need it
+only to go back to 1.0: stop the server, delete `wbmp_pins.txt` and rename the copy to `wbmp_pins.txt`. Players who set their PIN
+later set it again. **Once you know you will not go back, delete the copy, and until then give it to nobody:** the players' PINs are
+much easier to guess from it than from the new file.
+
+**The players' launcher notices when the server is not the one it was last time** and asks them whether to give it their PIN. This
+happens when you delete the world's folder or change the number of slots (8, 16, 32). Tell them beforehand. Moving the whole folder to
+another PC, a new address or "New world" does not cause it.
 
 - **To go back to your copy:** stop the server, put the copied folder in place of the current one and start the server.
 - **To move the world to another PC:** install the server there and put both copies in the same places.
 - **To go back only a little:** stop the server, open a command line in its folder and type `wbmp-server.exe --battle --arena --load 11`. The
   console command `backups` shows which of the slots 10, 11 and 12 is how old.
+- **When the world keeps crashing after its start:** the server tries the newest save three times in a row, then goes back to a
+  slightly older one by itself. It says so in the console and to every player who joins, with the number of game hours lost. Nothing
+  is deleted: the save the world crashed from is in the folder `suspect_<date_time>` beside the others, with a note on how to try it
+  again. If you do not want this, put the line `backup_fallback = 0` into `server.cfg`.
 - **To start again:** tick **New world** before starting. The old saves are overwritten one by one, so copy the folder first. The
   console command `wipe yes` starts a new campaign too, but the players keep their characters.
 
