@@ -26,7 +26,7 @@ kdo je vyrobil, a řekne to:
 - **Antivir smazal wbmp.dll nebo instalátor:** obnov soubor z karantény a přidej výjimku pro složku `%LOCALAPPDATA%\WBMP`. WBMP
   vkládá do hry vlastní knihovnu a to některé antiviry považují za útok.
 - **Chyba 0xc0e90002:** Řízení inteligentních aplikací blokuje každý program bez podpisu a výjimky nezná. Jde jen vypnout celé
-  (Zabezpečení Windows → Řízení aplikací a prohlížečů) a to rozhodnutí je na tobě.
+  (Zabezpečení Windows → Řízení aplikací a prohlížečů). Defender zůstane zapnutý.
 
 Instalátor přidá vedle Native vlastní modul. Tvoje hra pro jednoho hráče i uložené pozice zůstanou, jak jsou.
 

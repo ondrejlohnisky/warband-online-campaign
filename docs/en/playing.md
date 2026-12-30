@@ -26,7 +26,7 @@ know who made them and says so:
 - **The antivirus deleted wbmp.dll or the installer:** restore the file from quarantine and add an exception for the folder
   `%LOCALAPPDATA%\WBMP`. WBMP loads its own library into the game, which some antiviruses take for an attack.
 - **Error 0xc0e90002:** Smart App Control blocks every program without a signature and knows no exceptions. It can only be turned
-  off as a whole (Windows Security → App & browser control), and that decision is yours.
+  off as a whole (Windows Security → App & browser control). Defender stays on.
 
 The installer adds its own module next to the game's Native. Your single-player game and saves stay as they are.
 
