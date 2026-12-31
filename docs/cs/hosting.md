@@ -3,17 +3,17 @@
 **Česky** · [English](../en/hosting.md)
 
 Návod pro toho, u koho svět poběží: jak ho spustit, jak se do něj dostanou kamarádi a co dělat, když to nejde. Všechno se dělá
-v launcheru, bez příkazů; poslední kapitoly jsou pro servery, které běží celý den.
+v launcheru, bez příkazů. Poslední kapitoly jsou pro servery, které běží celý den.
 
 ## Co potřebuješ
 
 - Windows 10 nebo 11 a Mount & Blade: Warband ze Steamu (verze 1.174), Steam běží a jsi v něm přihlášený.
-- 8 GB paměti je nejméně, když na jednom PC hostuješ i hraješ; s 16 GB to běží pohodlně.
+- 8 GB paměti je nejméně, když na jednom PC hostuješ i hraješ. S 16 GB to běží pohodlně.
 - **WBMP-Server-Setup.exe** z [webu](https://wbmp.bestcraft.cz/#server). Obsahuje i launcher pro hraní, takže instalátor hráče
   nepotřebuješ. Kamarádi si nainstalují jen ten pro hráče.
 
 Jestli už WBMP pro hráče máš, nech ho být, nebo ho odinstaluj, jak chceš. K hostování otevři ten launcher, který má dole panel
-**Hostovat server**; zástupce na ploše otevírá ten, který byl nainstalovaný naposled.
+**Hostovat server**. Zástupce na ploše otevírá ten, který byl nainstalovaný naposled.
 
 ## Dva způsoby hostování
 
@@ -28,13 +28,15 @@ Oba hrají stejný svět: můžeš začít jedním a pokračovat druhým.
 
 ## Hostovat a hrát krok za krokem
 
-1. Otevři launcher, vyplň jméno ve hře a PIN (aspoň 3 znaky, vymyslíš si ho; chrání tvou postavu).
+1. Otevři launcher, vyplň jméno ve hře a PIN (aspoň 3 znaky, vymyslíš si ho, chrání tvou postavu).
 2. Klikni na **Hostovat a hrát**.
 3. Poprvé se Windows zeptají nejvýš na dvě věci. Na wbmp-server.exe odpověz **Ano** a u otázky firewallu na Warband dej
    **Povolit**. Bez toho se k tobě nikdo nedostane.
 4. Svět se asi minutu načítá, pak se tvoje hra spustí sama a vytvoříš si postavu.
-5. V launcheru klikni na **Adresa pro kamarády**. Adresa se zkopíruje: pošli ji kamarádům.
-6. Kamarádi otevřou svůj launcher, vloží ji do pole **Adresa serveru**, vyplní vlastní jméno a PIN a kliknou na **Připojit**.
+5. V launcheru se vedle tlačítka **Adresa pro kamarády** ukáže kód, například ABCD-EFGH-JKLM. Klikni na tlačítko: kód se zkopíruje a
+   pošleš ho kamarádům.
+6. Kamarádi otevřou svůj launcher, vloží kód do pole **Adresa serveru**, vyplní vlastní jméno a PIN a kliknou na **Připojit**. Kód
+   zůstává stejný i příště.
 
 Až skončíte, vypni hru. Svět se uloží a příště budete všichni pokračovat tam, kde jste přestali.
 
@@ -44,9 +46,17 @@ Ve stejné domácí síti se nenastavuje nic. Tvůj server se jim ukáže v sezn
 
 ## Kamarádi přes internet
 
-Router cizí lidi dovnitř nepouští a tvoje kamarády od nich nepozná. Máš dvě možnosti.
+Nejjednodušší je kód z launcheru. Když se s ním kamarád nepřipojí, jsou tu dvě další možnosti: VPN a přesměrování portů.
 
-### VPN: ta jednodušší
+### Kód: bez nastavování
+
+Kamarád zadá kód místo adresy a na routeru nic nenastavuješ. Spojí se přímo s tvým PC, a když to vaše sítě nedovolí, jde hra přes
+server projektu. Hostovat a hrát má kód zapnutý samo. Serveru, který spouštíš tlačítkem **Spustit server**, ho zapneš
+v **Nastavení serveru** na řádku Připojení kódem.
+
+### VPN
+
+Router cizí lidi dovnitř nepouští a tvoje kamarády od nich nepozná. VPN z vás udělá jednu síť.
 
 Všichni si nainstalujete stejný program zdarma (Radmin VPN nebo ZeroTier) a připojíte se v něm do jedné sítě. Tvůj server se pak
 kamarádům ukáže v seznamu, jako by seděli vedle tebe. Když ne, dej jim svou adresu z programu VPN. S Tailscale se adresa
@@ -72,12 +82,14 @@ Nejdřív se zeptej, co přesně mu launcher napsal.
 
 | Co kamarád vidí | Co s tím |
 |---|---|
-| Server neodpovídá | Běží ti server? Po spuštění potřebuje asi minutu. Pak zkontroluj adresu, obě otázky Windows (níže) a porty nebo VPN. |
+| Server neodpovídá | Běží ti server? Po spuštění potřebuje asi minutu. Pak zkontroluj kód nebo adresu, obě otázky Windows (níže) a porty nebo VPN. |
+| Hostitel s tímhle kódem teď není | Hostuješ právě teď? Pošli kamarádovi kód, který launcher ukazuje dnes. |
 | Server má jinou verzi | Launcher se aktualizuje sám při otevření: oba zavřete hru a otevřete launcher znovu. |
 | Špatný PIN | Jméno už má někdo jiný, nebo kamarád PIN zapomněl. Ať si vybere jiné jméno, nebo jako správce PIN smaž: do chatu `/resetpin Jméno`. |
 | Server je plný | Všechna místa pro postavy jsou obsazená. Uvolni místo někoho, kdo už nehraje: F9 na mapě, záložka Hráči, nebo `/freeslot Jméno ano`. Postava tím zmizí navždy. |
 | Mapa funguje, společné bitvy ne | Není přesměrovaný UDP 7240, jen 7777. |
 | Společné bitvy chtějí klíč | Kamarádův Warband nemá sériový klíč: Steam → Knihovna → pravým tlačítkem na hru → Spravovat → Klíče CD; pak ho vloží v launcheru. |
+| Uvízl ve scéně nebo v menu | Jako správce napiš do chatu `/unstuck Jméno`. |
 | Ty jeho jméno vidíš, on má černou obrazovku nebo mu hra spadne | Ať v launcheru klikne na **Odeslat logy**. |
 
 **Některou otázku Windows jsi odmítl?** Otevři Zabezpečení Windows → Firewall a ochrana sítě → Povolit aplikaci v bráně firewall,
@@ -103,7 +115,7 @@ dělá a jaká je výchozí. Platí od dalšího spuštění serveru.
   zatíží počítač serveru.
 - **Obtížnost** platí pro všechny ve světě, ať mají ve své hře nastaveno cokoli.
 
-Všechno ostatní je v souboru `server.cfg`, který ukáže tlačítko **Složka serveru**. Otevři ho v Poznámkovém bloku; každý řádek je v
+Všechno ostatní je v souboru `server.cfg`, který ukáže tlačítko **Složka serveru**. Otevři ho v Poznámkovém bloku. Každý řádek je v
 něm popsaný (anglicky). Hostitelé nejčastěji mění tyhle:
 
 | Řádek | Co dělá |
@@ -117,7 +129,7 @@ něm popsaný (anglicky). Hostitelé nejčastěji mění tyhle:
 
 ## Kdo se smí připojit
 
-Bez nastavení každý, kdo zná adresu. Chceš-li pustit jen někoho, napiš je do souboru `whitelist.txt` ve složce serveru, každého na
+Bez nastavení každý, kdo zná kód nebo adresu. Chceš-li pustit jen někoho, napiš je do souboru `whitelist.txt` ve složce serveru, každého na
 jeden řádek: jméno ve hře a heslo k němu.
 
 ```
@@ -137,12 +149,12 @@ uložíš svět. Totéž umí příkazy v chatu (vypíše je `/help`) a konzole 
 
 ## Zálohy a návrat zpátky
 
-Svět se ukládá sám každých 10 minut a při zastavení serveru. Zůstávají tři nejnovější uložení a po pádu server pokračuje z
-posledního.
+Svět se ukládá sám nejméně každých 10 minut a při zastavení serveru. Po pádu server pokračuje z posledního uložení. Zůstávají čtyři:
+nejnovější, jedno z poslední hodiny, jedno asi hodinu až dvě staré a poslední uložení z minulého večera (den tu začíná v 6 ráno).
 
 Všechno je ve tvých Dokumentech ve složce `Mount&Blade Warband Savegames\WBMP` (světy pro 16 a 32 hráčů ve `WBMP16` a `WBMP32`).
-**Jednou za čas si celou tu složku zkopíruj jinam**, když server neběží: je v ní svět, postavy i PINy. Zkopíruj i `server.cfg` ze
-složky serveru. Soubor `wbmp_pins.txt` z té složky nikomu nedávej: jsou v něm PINy hráčů a klíč tvého serveru, bez kterého neplatí.
+**Jednou za čas si celou tu složku zkopíruj jinam**, když server neběží: je v ní svět, postavy i PINy. Zkopíruj i `server.cfg`,
+`whitelist.txt` a složku `scripts` ze složky serveru, pokud je tam máš, a `wbmp-relay.key`, ať ti zůstane stejný kód. Soubor `wbmp_pins.txt` z té složky nikomu nedávej: jsou v něm PINy hráčů a klíč tvého serveru, bez kterého neplatí.
 
 **Přešel jsi z verze 1.0?** Server si při prvním startu uloží vedle i původní soubor jako `wbmp_pins_1.0.txt`. Potřebuješ ho jen k
 návratu na 1.0: zastav server, smaž `wbmp_pins.txt` a kopii přejmenuj na `wbmp_pins.txt`. Kdo si nastavil PIN až potom, nastaví si ho
@@ -153,9 +165,11 @@ než z nového souboru.
 světem nebo změníš počet míst (8, 16, 32). Řekni jim to předem. Přesun celé složky na jiné PC, nová adresa ani „Nový svět“ to nezpůsobí.
 
 - **Návrat ke tvé kopii:** zastav server, dej zkopírovanou složku místo té současné a server spusť.
-- **Přesun světa na jiné PC:** nainstaluj tam server a obě kopie dej na stejná místa.
+- **Přesun světa na jiné PC:** nainstaluj tam server a všechno zkopírované dej na stejná místa. Bez `whitelist.txt` se na server
+  dostane každý.
 - **Návrat jen o kousek:** zastav server, v jeho složce otevři příkazový řádek a napiš `wbmp-server.exe --battle --arena --load 11`. Příkaz konzole
-  `backups` ukáže, které z míst 10, 11 a 12 je jak staré.
+  `backups` ukáže, které z míst 10 až 13 je jak staré a který den kampaně v něm je. Uložení, ze kterého jsi odešel, zůstane do dalšího
+  dne, takže se k němu můžeš stejně vrátit.
 - **Když svět po startu pořád padá:** třikrát za sebou se server pokusí o nejnovější uložení, pak se sám vrátí k o kousek staršímu.
   Napíše to do konzole i všem hráčům při připojení, i kolik herních hodin se ztratilo. Nic nemaže: uložení, ze kterého svět padal,
   je ve složce `suspect_<datum_čas>` vedle ostatních a uvnitř je návod, jak ho zkusit znovu. Kdo to nechce, dá do `server.cfg` řádek
@@ -165,7 +179,7 @@ světem nebo změníš počet míst (8, 16, 32). Řekni jim to předem. Přesun 
 
 ## Aktualizace
 
-Server se po nové verzi dívá sám. Stáhne ji hned, ale nainstaluje ji, až nikdo nehraje; pak svět uloží a asi za minutu běží znovu.
+Server se po nové verzi dívá sám. Stáhne ji hned, ale nainstaluje ji, až nikdo nehraje. Pak svět uloží a asi za minutu běží znovu.
 Launchery kamarádů se aktualizují při otevření.
 
 Když už má kamarád novou verzi a nemůže dovnitř, nečekej: jako správce napiš ve hře `/restart`, nebo v konzoli `update`.
@@ -186,7 +200,7 @@ Každá bitva je celá hra v paměti: počítej asi 1,3 GB na svět a 1,4 GB na 
 
 ## Vlastní pravidla a události
 
-Server může mít vlastní příkazy, události a úkoly napsané v Lua; hráči nic neinstalují. Hotové jsou ve složce serveru v
+Server může mít vlastní příkazy, události a úkoly napsané v Lua. Hráči nic neinstalují. Hotové jsou ve složce serveru v
 `scripts\examples`. Jak začít: [návod na skripty serveru](scripting.md).
 
 ## Když nic nepomáhá
