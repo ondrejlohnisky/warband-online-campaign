@@ -60,7 +60,7 @@ The other keys are the same as in Warband.
 |---|---|
 | Enter | opens the chat |
 | Tab on the map | shows who is playing |
-| Right click on a player's party | offers **Accompany**: your party follows theirs |
+| Right click on a player's party | offers **Travel together**: your party follows theirs |
 | F at a player | a talk in a tavern, a hall or the street |
 | F at a bench or a chair | you sit down; X or F gets you up again |
 | G at a player | a toast, a bow, a handshake or an embrace |

@@ -59,7 +59,7 @@ Ostatní klávesy jsou stejné jako ve Warbandu.
 |---|---|
 | Enter | otevře chat |
 | Tab na mapě | ukáže, kdo hraje |
-| Pravé tlačítko myši na družinu hráče | nabídne **Přidružit se**: tvoje družina pojede za ním |
+| Pravé tlačítko myši na družinu hráče | nabídne **Cestovat spolu**: tvoje družina pojede za ním |
 | F u hráče | rozhovor v hospodě, v síni i na ulici |
 | F u lavice nebo židle | posadíš se; X nebo F tě zase zvedne |
 | G u hráče | přípitek, úklona, podání ruky nebo objetí |
