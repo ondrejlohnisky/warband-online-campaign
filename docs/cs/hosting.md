@@ -9,11 +9,12 @@ v launcheru, bez příkazů. Poslední kapitoly jsou pro servery, které běží
 
 - Windows 10 nebo 11 a Mount & Blade: Warband ze Steamu (verze 1.174), Steam běží a jsi v něm přihlášený.
 - 8 GB paměti je nejméně, když na jednom PC hostuješ i hraješ. S 16 GB to běží pohodlně.
-- **WBMP-Server-Setup.exe** z [webu](https://wbmp.bestcraft.cz/#server). Obsahuje i launcher pro hraní, takže instalátor hráče
-  nepotřebuješ. Kamarádi si nainstalují jen ten pro hráče.
+- Na večer s kamarády stačí **launcher pro hráče** (od verze 1.0.7). Při prvním kliknutí na **Hostovat a hrát** řekne, co
+  stáhne a jak je to velké (asi 4 MB), a po tvém souhlasu si server přidá vedle sebe. Kamarádi si nainstalují totéž.
+- Na server, který běží celý den, je **WBMP-Server-Setup.exe** z [webu](https://wbmp.bestcraft.cz/#server). Obsahuje i launcher
+  pro hraní, takže instalátor hráče pak nepotřebuješ.
 
-Jestli už WBMP pro hráče máš, nech ho být, nebo ho odinstaluj, jak chceš. K hostování otevři ten launcher, který má dole panel
-**Hostovat server**. Zástupce na ploše otevírá ten, který byl nainstalovaný naposled.
+Máš oba? Zástupce na ploše otevírá ten, který byl nainstalovaný naposled. Svět mají společný.
 
 ## Dva způsoby hostování
 
@@ -29,7 +30,7 @@ Oba hrají stejný svět: můžeš začít jedním a pokračovat druhým.
 ## Hostovat a hrát krok za krokem
 
 1. Otevři launcher, vyplň jméno ve hře a PIN (aspoň 3 znaky, vymyslíš si ho, chrání tvou postavu).
-2. Klikni na **Hostovat a hrát**.
+2. Dole v panelu **Hostovat server** klikni na **Hostovat a hrát**. V launcheru pro hráče poprvé potvrď stažení serveru, dál to jde samo.
 3. Poprvé se Windows zeptají nejvýš na dvě věci. Na wbmp-server.exe odpověz **Ano** a u otázky firewallu na Warband dej
    **Povolit**. Bez toho se k tobě nikdo nedostane.
 4. Svět se asi minutu načítá, pak se tvoje hra spustí sama a vytvoříš si postavu.
@@ -181,6 +182,9 @@ světem nebo změníš počet míst (8, 16, 32). Řekni jim to předem. Přesun 
 
 Server se po nové verzi dívá sám. Stáhne ji hned, ale nainstaluje ji, až nikdo nehraje. Pak svět uloží a asi za minutu běží znovu.
 Launchery kamarádů se aktualizují při otevření.
+
+Server, který si stáhl launcher pro hráče, se aktualizuje s launcherem. Když už hostovat nechceš, smaže ho tlačítko **Odebrat
+server**. Světy a nastavení zůstanou.
 
 Když už má kamarád novou verzi a nemůže dovnitř, nečekej: jako správce napiš ve hře `/restart`, nebo v konzoli `update`.
 

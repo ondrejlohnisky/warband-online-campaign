@@ -9,11 +9,13 @@ Everything here is done from the launcher, no commands needed. The last chapters
 
 - Windows 10 or 11 and Mount & Blade: Warband from Steam (version 1.174), with Steam running and signed in.
 - 8 GB of memory is the least when you host and play on one PC. With 16 GB it runs comfortably.
-- **WBMP-Server-Setup.exe** from [the website](https://wbmp.bestcraft.cz/en/#server). It contains the launcher for playing, so
-  you do not need the player's installer. Your friends install only the player's one.
+- For an evening with friends the **player's launcher** is enough (since version 1.0.7). The first time you click **Host and
+  play** it says what it will download and how big it is (about 4 MB), and when you agree it puts the server beside itself. Your
+  friends install the same.
+- For a server that runs all day there is **WBMP-Server-Setup.exe** from [the website](https://wbmp.bestcraft.cz/en/#server). It
+  contains the launcher for playing, so you do not need the player's installer then.
 
-If you already have the player's WBMP, leave it or uninstall it, as you like. For hosting open the launcher that has the
-panel **Host a server** at the bottom. The desktop shortcut opens the one installed last.
+Do you have both? The desktop shortcut opens the one installed last. They share the same world.
 
 ## The two ways to host
 
@@ -29,7 +31,7 @@ Both use the same world: you can start with one and go on with the other.
 ## Host and play, step by step
 
 1. Open the launcher and fill in your in-game name and a PIN (at least 3 characters, you make it up, it guards your character).
-2. Click **Host and play**.
+2. In the panel **Host a server** at the bottom click **Host and play**. In the player's launcher agree to the download of the server the first time; the rest goes by itself.
 3. The first time Windows asks up to two questions. Say **Yes** to the one about wbmp-server.exe and **Allow** to the one of the
    firewall about Warband. Without them nobody else gets in.
 4. The world loads for about a minute, then your game starts by itself and you make your character.
@@ -187,6 +189,9 @@ another PC, a new address or "New world" does not cause it.
 
 The server looks for a new version by itself. It downloads it at once but installs it only when nobody plays. Then it saves the
 world and starts again in about a minute. Your friends' launchers update when they open.
+
+A server the player's launcher downloaded is updated with the launcher. When you no longer want to host, the button **Remove the
+server** deletes it. The worlds and the settings stay.
 
 When a friend already has the new version and cannot get in, do not wait: type `/restart` in the game as an admin, or `update` in the
 console.
